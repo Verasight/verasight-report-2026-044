@@ -1,5 +1,4 @@
 {
-  "schema_version": "0.1.0",
   "report_id": "2026-044",
   "repo_name": "verasight-report-2026-044",
   "title": "Verasight Client Omnibus Survey #2026-044",
@@ -21,7 +20,5 @@
     "Elections, Civic Life, & the Environment",
     "Identity, Politics, & Social Trust",
     "Health, Community, & Personal Values"
-  ],
-  "publication_status": "ready_for_draft",
-  "reuse_status": "reference_only_pending_verasight_license_decision"
+  ]
 }
