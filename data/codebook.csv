@@ -1,0 +1,981 @@
+question_id,option_id,option_label,is_missing
+2026-044_q1_1,1,Very comfortable,false
+2026-044_q1_1,2,Somewhat comfortable,false
+2026-044_q1_1,3,Not very comfortable,false
+2026-044_q1_1,4,Not at all comfortable,false
+2026-044_q1_10,1,"Alcoholic Beverages (e.g., beer/wine, liquor)",false
+2026-044_q1_10,2,"E-cigarettes (e.g., JUUL, Vuse)",false
+2026-044_q1_10,3,"Nicotine pouches (e.g., Zyn, Velo)",false
+2026-044_q1_10,4,"Cannabis products containing THC (e.g., edibles, smoking/vaping products)",false
+2026-044_q1_10,5,"Cannabis products not containing THC (e.g., hemp, CBD oils and drinks)",false
+2026-044_q1_10,6,"GLP-1 drugs for weight loss (e.g., Ozempic, Wegovy)",false
+2026-044_q1_10,7,"Online sportsbooks (e.g., Draftkings, Fanduel)",false
+2026-044_q1_10,8,"Online prediction markets (e.g., Kalshi, Polymarket, Predictit)",false
+2026-044_q1_10,9,None of the above,false
+2026-044_q1_11,1,4 or more times a week,false
+2026-044_q1_11,2,2-3 times a week,false
+2026-044_q1_11,3,Once a week,false
+2026-044_q1_11,4,2-3 times a month,false
+2026-044_q1_11,5,Once a month,false
+2026-044_q1_11,6,Less than once a month,false
+2026-044_q1_11,7,Not at all,false
+2026-044_q1_12,1,Crypto,false
+2026-044_q1_12,2,Other (please specify):,false
+2026-044_q1_12,3,None of the above,false
+2026-044_q1_12,4,Earnings,false
+2026-044_q1_12,5,The Economy,false
+2026-044_q1_12,6,Elections,false
+2026-044_q1_12,7,US Politics,false
+2026-044_q1_12,8,Sports,false
+2026-044_q1_12,9,Global Politics,false
+2026-044_q1_12,10,Pop Culture,false
+2026-044_q1_12,11,Tech,false
+2026-044_q1_13,1,"Buying a lottery ticket (e.g., Powerball, MegaMillions)",false
+2026-044_q1_13,2,None of the above,false
+2026-044_q1_13,3,Buying a scratch tickets,false
+2026-044_q1_13,4,Playing Daily Fantasy Sports with a prize pool (games where users set lineups of professional athletes that accure points for one game or slate of games).,false
+2026-044_q1_13,5,Playing Season-Long Fantasy Sports with a prize pool (games where users set lineups of professional athletes that accrue points for an entire season).,false
+2026-044_q1_13,6,"Filling out ""March Madness"" Brackets for a cash prize",false
+2026-044_q1_13,7,"Trading on Prediction markets like Kalshi, Predictit, Polymarket (betting on future events like political elections).",false
+2026-044_q1_13,8,Trading cryptocurrency.,false
+2026-044_q1_13,9,Trading stocks.,false
+2026-044_q1_13,10,Investing in a 401k (stock market based retirement account).,false
+2026-044_q1_14,1,Stay legal,false
+2026-044_q1_14,2,Be completely illegal,false
+2026-044_q1_14,3,Be legal only for adults,false
+2026-044_q1_14,4,I have no opinion,false
+2026-044_q1_15,1,Much more interested than before,false
+2026-044_q1_15,2,Somewhat more interested,false
+2026-044_q1_15,3,About the same,false
+2026-044_q1_15,4,Somewhat less interested,false
+2026-044_q1_15,5,Much less interested,false
+2026-044_q1_15,6,I have never been interested,false
+2026-044_q1_16,1,I watch or have watched it regularly,false
+2026-044_q1_16,2,I've watched a few episodes,false
+2026-044_q1_16,3,I've heard of it but haven't watched,false
+2026-044_q1_16,4,I haven't heard of it,false
+2026-044_q1_19,1,More strict,false
+2026-044_q1_19,2,Kept about the same,false
+2026-044_q1_19,3,Less strict,false
+2026-044_q1_19,4,Gambling should not be regulated at all,false
+2026-044_q1_2,1,Very concerned,false
+2026-044_q1_2,2,Somewhat concerned,false
+2026-044_q1_2,3,Not very concerned,false
+2026-044_q1_2,4,Not at all concerned,false
+2026-044_q1_20,1,National/Federal Government,false
+2026-044_q1_20,2,State Governments,false
+2026-044_q1_20,3,Individual Municipalities,false
+2026-044_q1_20,4,Gambling should not be regulated at all,false
+2026-044_q1_20,5,Not sure,false
+2026-044_q1_21,1,Very important,false
+2026-044_q1_21,2,Somewhat important,false
+2026-044_q1_21,3,Not too important,false
+2026-044_q1_21,4,Not at all important,false
+2026-044_q1_21,5,Not sure / don't know,false
+2026-044_q1_22,1,A clear path to increasing my income and advancing my career,false
+2026-044_q1_22,2,A schedule that fits around my job and family responsibilities,false
+2026-044_q1_22,3,"Learning how to use AI and emerging technologies in practical, job-relevant ways",false
+2026-044_q1_22,4,Earning credit for work experience and building a portfolio based on real projects,false
+2026-044_q1_22,5,Ongoing coaching and support to help me stay on track and advance my career,false
+2026-044_q1_22,6,Low or no upfront tuition costs,false
+2026-044_q1_22,7,I wouldn't be interested in pursuing college,false
+2026-044_q1_23,1,Learning more about a current issue that is ongoing,false
+2026-044_q1_23,2,Processing or understanding recent events that happened in the past week,false
+2026-044_q1_23,3,Gathering information to win an argument with someone else,false
+2026-044_q1_23,4,Fact-checking something I saw online or heard from someone,false
+2026-044_q1_23,5,I never use chatbots to inform myself about politics,false
+2026-044_q1_24,1,"Earning rewards, prizes, or gift cards",false
+2026-044_q1_24,2,"Unlocking levels, badges, or achievements",false
+2026-044_q1_24,3,Maintaining streaks for daily completion,false
+2026-044_q1_24,4,Competing in challenges or leaderboards,false
+2026-044_q1_24,5,Receiving encouraging messages or praise,false
+2026-044_q1_24,6,Seeing visual progress bars or improvement charts,false
+2026-044_q1_24,7,This does not apply to me,false
+2026-044_q1_25,1,Rewards for completing treatment tasks,false
+2026-044_q1_25,2,Streak tracking that reset if I missed a day,false
+2026-044_q1_25,3,Progress tracking showing symptom improvement over time,false
+2026-044_q1_25,4,Challenges or goals that I could complete,false
+2026-044_q1_25,5,Positive feedback or praise after logging treatment,false
+2026-044_q1_25,6,Friendly competition with others my age,false
+2026-044_q1_25,7,This does not apply to me,false
+2026-044_q1_26,1,Yes,false
+2026-044_q1_26,2,No,false
+2026-044_q1_26,3,Not sure,false
+2026-044_q1_27,1,Strongly disagree,false
+2026-044_q1_27,2,Disagree,false
+2026-044_q1_27,3,Slightly disagree,false
+2026-044_q1_27,4,Neither agree nor disagree,false
+2026-044_q1_27,5,Slightly agree,false
+2026-044_q1_27,6,Agree,false
+2026-044_q1_27,7,Strongly agree,false
+2026-044_q1_28,1,A lot more sensitive than the content of my phone conversations,false
+2026-044_q1_28,2,Somewhat more sensitive than the content of my phone conversations,false
+2026-044_q1_28,3,About as sensitive as the content of my phone conversations,false
+2026-044_q1_28,4,Somewhat less sensitive than the content of my phone conversations,false
+2026-044_q1_28,5,A lot less sensitive than the content of my phone conversations,false
+2026-044_q1_29,1,Strongly disagree,false
+2026-044_q1_29,2,Disagree,false
+2026-044_q1_29,3,Somewhat disagree,false
+2026-044_q1_29,4,Neither agree nor disagree,false
+2026-044_q1_29,5,Somewhat agree,false
+2026-044_q1_29,6,Agree,false
+2026-044_q1_29,7,Strongly agree,false
+2026-044_q1_3,1,One Battle After Another,false
+2026-044_q1_3,2,Sinners,false
+2026-044_q1_3,3,Hamnet,false
+2026-044_q1_3,4,Marty Supreme,false
+2026-044_q1_3,5,Bugonia,false
+2026-044_q1_3,6,F1,false
+2026-044_q1_3,7,Frankenstein,false
+2026-044_q1_3,8,The Secret Agent,false
+2026-044_q1_3,9,Sentimental Value,false
+2026-044_q1_3,10,Train Dreams,false
+2026-044_q1_3,11,I really don't know,false
+2026-044_q1_30_1,1,1,false
+2026-044_q1_30_1,2,2,false
+2026-044_q1_30_1,3,3,false
+2026-044_q1_30_1,4,4,false
+2026-044_q1_30_2,1,1,false
+2026-044_q1_30_2,2,2,false
+2026-044_q1_30_2,3,3,false
+2026-044_q1_30_2,4,4,false
+2026-044_q1_30_3,1,1,false
+2026-044_q1_30_3,2,2,false
+2026-044_q1_30_3,3,3,false
+2026-044_q1_30_3,4,4,false
+2026-044_q1_30_4,1,1,false
+2026-044_q1_30_4,2,2,false
+2026-044_q1_30_4,3,3,false
+2026-044_q1_30_4,4,4,false
+2026-044_q1_31,1,1- Strongly disagree,false
+2026-044_q1_31,2,2- Disagree,false
+2026-044_q1_31,3,3- Slightly disagree,false
+2026-044_q1_31,4,4- Neutral,false
+2026-044_q1_31,5,5- Slightly agree,false
+2026-044_q1_31,6,6- Agree,false
+2026-044_q1_31,7,7- Strongly agree,false
+2026-044_q1_32,1,1- Not concerned at all,false
+2026-044_q1_32,2,2- Relatively unconcerned,false
+2026-044_q1_32,3,3- Slightly unconcerned,false
+2026-044_q1_32,4,4- Neutral,false
+2026-044_q1_32,5,5- Slightly concerned,false
+2026-044_q1_32,6,6- Concerned,false
+2026-044_q1_32,7,7- Very concerned,false
+2026-044_q1_33,1,A great deal of confidence,false
+2026-044_q1_33,2,A fair amount of confidence,false
+2026-044_q1_33,3,Not too much confidence,false
+2026-044_q1_33,4,No confidence at all,false
+2026-044_q1_34,1,I do not know what Substack is,false
+2026-044_q1_34,2,I subscribe to one Substack that mostly focuses on news and politics,false
+2026-044_q1_34,3,I subscribe to two Substacks that mostly focus on news and politics,false
+2026-044_q1_34,4,I subscribe to more than two Substacks that mostly focus on news and politics,false
+2026-044_q1_34,5,"I subscribe to Substacks, but not to any that mostly focus on news and politics",false
+2026-044_q1_34,6,"I know what Substack is, but I do not subscribe to any Substacks",false
+2026-044_q1_4,1,"Yes, I invest in individual stocks",false
+2026-044_q1_4,2,"Yes, I invest through index funds, mutual funds, or ETFs",false
+2026-044_q1_4,3,"Yes, I have a retirement account (like a 401(k) or IRA)",false
+2026-044_q1_4,4,"No, I don't have any stock market investments",false
+2026-044_q1_4,5,I'm not sure,false
+2026-044_q1_5,1,To research financial topics,false
+2026-044_q1_5,2,To research investment options,false
+2026-044_q1_5,3,To research financial companies/providers,false
+2026-044_q1_5,4,To help find a financial professional,false
+2026-044_q1_5,5,"I have made a decision about my finances (saving, budgeting, spending, etc.) based on what I learned from AI",false
+2026-044_q1_5,6,I have made a specific investment based on what I learned from AI,false
+2026-044_q1_5,7,I have selected a financial company/provider based on what I learned from AI,false
+2026-044_q1_5,8,Other,false
+2026-044_q1_5,9,I have NOT used AI when it comes to finances/investing,false
+2026-044_q1_6,1,Have a large network of doctors and hospitals,false
+2026-044_q1_6,2,Other,false
+2026-044_q1_6,3,Help me find a new provider when I need one,false
+2026-044_q1_6,4,Eliminate the need for referrals,false
+2026-044_q1_6,5,Approve claims and treatments faster,false
+2026-044_q1_6,6,Provide accurate cost estimates for procedures,false
+2026-044_q1_6,7,Have knowledgeable and empathetic customer service representatives,false
+2026-044_q1_6,8,Proactively reach out to help me navigate the health care system,false
+2026-044_q1_6,9,Offer incentives/rewards for various activities,false
+2026-044_q1_6,10,Help me better understand my health plan and how to use it,false
+2026-044_q1_7,1,No,false
+2026-044_q1_7,2,Yes,false
+2026-044_q1_8,1,No,false
+2026-044_q1_8,2,Yes,false
+2026-044_q1_9,1,"Government officials should be FORBIDDEN from trading on prediction markets, but ONLY if they have ""inside"" (non-public)",false
+2026-044_q1_9,2,"Government officials should be FORBIDDEN from trading on prediction markets, even if they DO NOT have ""inside"" informati",false
+2026-044_q1_9,3,Government officials should NOT BE FORBIDDEN from trading on prediction markets under any circumstances.,false
+2026-044_q2_1,1,Yes,false
+2026-044_q2_1,2,No,false
+2026-044_q2_1,3,Prefer not to say,false
+2026-044_q2_10,1,The price of a common set of goods from month to month,false
+2026-044_q2_10,2,"The inflation rate, which indicates the changes in the price of a common set of goods from month to month",false
+2026-044_q2_10,3,Options A and B would be equally informative because they are the same,false
+2026-044_q2_10,4,"Options A and B are different, but they both would be still be informative to me",false
+2026-044_q2_11,1,The price of a common set of goods,false
+2026-044_q2_11,2,Changes in the price of a common set of goods,false
+2026-044_q2_11,3,Options A and B would be of equal interest to me because they are the same,false
+2026-044_q2_11,4,"Options A and B are different, but they both would be of interest to me",false
+2026-044_q2_12,1,0 years,false
+2026-044_q2_12,2,1-5 years,false
+2026-044_q2_12,3,6-10 years,false
+2026-044_q2_12,4,11-20 years,false
+2026-044_q2_12,5,More than 20 years,false
+2026-044_q2_13,1,The federal government has basically no ability to lower prices,false
+2026-044_q2_13,2,"The federal government has the ability to slow down the spike in prices, but it does not have the ability to get prices",false
+2026-044_q2_13,3,The federal government has the ability to get prices back down to where they were before the spike,false
+2026-044_q2_14,1,Yes,false
+2026-044_q2_14,2,No,false
+2026-044_q2_14,3,Not sure,false
+2026-044_q2_15,1,Strongly approve,false
+2026-044_q2_15,2,Somewhat approve,false
+2026-044_q2_15,3,Somewhat disapprove,false
+2026-044_q2_15,4,Strongly disapprove,false
+2026-044_q2_15,5,Not sure,false
+2026-044_q2_16,1,Strongly support,false
+2026-044_q2_16,2,Somewhat support,false
+2026-044_q2_16,3,Somewhat oppose,false
+2026-044_q2_16,4,Strongly oppose,false
+2026-044_q2_16,5,Not sure / Don't know,false
+2026-044_q2_17,1,Strongly support,false
+2026-044_q2_17,2,Somewhat support,false
+2026-044_q2_17,3,Somewhat oppose,false
+2026-044_q2_17,4,Strongly oppose,false
+2026-044_q2_18,1,To physically recover from child birth,false
+2026-044_q2_18,2,To recover from your own serious health condition (mental or physical),false
+2026-044_q2_18,3,"To bond with a new child (birth, adoption, or foster)",false
+2026-044_q2_18,4,To care for a family member (or someone you consider family) with a serious health condition (mental or physical),false
+2026-044_q2_18,5,To handle a situation related to your own or a family member's experience with domestic or sexual violence,false
+2026-044_q2_18,6,To attend to matters related to a military family member's deployment or serious injury or illness,false
+2026-044_q2_18,7,None of the above,false
+2026-044_q2_19,1,To physically recover from child birth,false
+2026-044_q2_19,2,To recover from your own serious health condition (mental or physical),false
+2026-044_q2_19,3,"To bond with a new child (birth, adoption, or foster)",false
+2026-044_q2_19,4,To care for a family member (or someone you consider family) with a serious health condition (mental or physical),false
+2026-044_q2_19,5,To handle a situation related to your own or a family member's experience with domestic or sexual violence,false
+2026-044_q2_19,6,To attend to matters related to a military family member's deployment or serious injury or illness,false
+2026-044_q2_19,7,None of the above,false
+2026-044_q2_2,1,Every day,false
+2026-044_q2_2,2,A few times a week,false
+2026-044_q2_2,3,About once a week,false
+2026-044_q2_2,4,A few times a month,false
+2026-044_q2_2,5,Less than once a month,false
+2026-044_q2_2,6,Never,false
+2026-044_q2_20,1,The most important aspect of my life,false
+2026-044_q2_20,2,One of the most important aspects of my life,false
+2026-044_q2_20,3,Of some importance to my life,false
+2026-044_q2_20,4,Not that important to my life,false
+2026-044_q2_20,5,One of the least important aspects of my life,false
+2026-044_q2_20,6,Don't know,false
+2026-044_q2_20,7,Not currently working,false
+2026-044_q2_21,1,Gives me a sense of identity,false
+2026-044_q2_21,2,Just what I do for a living,false
+2026-044_q2_21,3,Don't know,false
+2026-044_q2_21,4,Not currently working,false
+2026-044_q2_22,1,Strongly agree,false
+2026-044_q2_22,2,Agree,false
+2026-044_q2_22,3,Neutral,false
+2026-044_q2_22,4,Disagree,false
+2026-044_q2_22,5,Strongly disagree,false
+2026-044_q2_23,1,Yes,false
+2026-044_q2_23,2,No,false
+2026-044_q2_24,1,Weekly or more often,false
+2026-044_q2_24,2,At least once monthly,false
+2026-044_q2_24,3,A few times a year,false
+2026-044_q2_24,4,"Only for major events (e.g., Presidential elections, Olympics, World Cup, etc.)",false
+2026-044_q2_24,5,I have never placed trades on event contract platforms.,false
+2026-044_q2_25,1,"Purchase similar products from a state-licensed marijuana dispensary, including if that requires traveling out of my sta",false
+2026-044_q2_25,2,Purchase from informal or unregulated sources that are local,false
+2026-044_q2_25,3,Stop using these types of products,false
+2026-044_q2_25,4,Switch to another intoxicating substance instead,false
+2026-044_q2_25,5,I do not use these products,false
+2026-044_q2_25,6,Not sure,false
+2026-044_q2_26,1,Strongly agree,false
+2026-044_q2_26,2,Somewhat agree,false
+2026-044_q2_26,3,Neither agree nor disagree,false
+2026-044_q2_26,4,Somewhat disagree,false
+2026-044_q2_26,5,Strongly disagree,false
+2026-044_q2_27,1,Much less likely,false
+2026-044_q2_27,2,Somewhat less likely,false
+2026-044_q2_27,3,Neither more nor less likely,false
+2026-044_q2_27,4,Somewhat more likely,false
+2026-044_q2_27,5,Much more likely,false
+2026-044_q2_28,1,Very unlikely,false
+2026-044_q2_28,2,Somewhat unlikely,false
+2026-044_q2_28,3,Neither likely nor unlikely,false
+2026-044_q2_28,4,Somewhat likely,false
+2026-044_q2_28,5,Very likely,false
+2026-044_q2_29,1,"No, I have not attended any local government meetings",false
+2026-044_q2_29,2,1 meeting,false
+2026-044_q2_29,3,2-5 meetings,false
+2026-044_q2_29,4,More than 5 meetings,false
+2026-044_q2_3,1,The United States should increase tariffs,false
+2026-044_q2_3,2,The United States should keep tariffs roughly where they are,false
+2026-044_q2_3,3,The United States should decrease tariffs,false
+2026-044_q2_3,4,Not sure,false
+2026-044_q2_30,1,There's been a lot of political conflict in my community,false
+2026-044_q2_30,2,There's been some political conflict in my community,false
+2026-044_q2_30,3,There's not been very much political conflict in my community,false
+2026-044_q2_30,4,I'm not sure whether there has been political conflict in my community,false
+2026-044_q2_31,1,"People do not have any control over whether or not they find a purpose in their life. If they have a purpose, it was giv",false
+2026-044_q2_31,2,"People have very little control over whether or not they find a purpose in their life. They can look for one, but whethe",false
+2026-044_q2_31,3,People have some control over whether or not they find a purpose in their life. If they really look for one they will pr,false
+2026-044_q2_31,4,People have complete control over whether or not they find a purpose in life. Finding a purpose is really a choice that,false
+2026-044_q2_32,1,Strongly disagree,false
+2026-044_q2_32,2,Disagree,false
+2026-044_q2_32,3,Neutral,false
+2026-044_q2_32,4,Agree,false
+2026-044_q2_32,5,Strongly agree,false
+2026-044_q2_33,1,Strongly agree,false
+2026-044_q2_33,2,Somewhat agree,false
+2026-044_q2_33,3,Neither agree nor disagree,false
+2026-044_q2_33,4,Somewhat disagree,false
+2026-044_q2_33,5,Strongly disagree,false
+2026-044_q2_4,1,Good thing for the U.S.,false
+2026-044_q2_4,2,Bad thing for the U.S.,false
+2026-044_q2_5_1,0,"",false
+2026-044_q2_5_1,1,"",false
+2026-044_q2_5_1,2,"",false
+2026-044_q2_5_1,3,"",false
+2026-044_q2_5_1,4,"",false
+2026-044_q2_5_1,5,"",false
+2026-044_q2_5_1,6,"",false
+2026-044_q2_5_1,7,"",false
+2026-044_q2_5_1,8,"",false
+2026-044_q2_5_1,9,"",false
+2026-044_q2_5_1,10,"",false
+2026-044_q2_5_1,11,"",false
+2026-044_q2_5_1,12,"",false
+2026-044_q2_5_1,13,"",false
+2026-044_q2_5_1,14,"",false
+2026-044_q2_5_1,15,"",false
+2026-044_q2_5_1,16,"",false
+2026-044_q2_5_1,17,"",false
+2026-044_q2_5_1,18,"",false
+2026-044_q2_5_1,19,"",false
+2026-044_q2_5_1,20,"",false
+2026-044_q2_5_1,21,"",false
+2026-044_q2_5_1,22,"",false
+2026-044_q2_5_1,23,"",false
+2026-044_q2_5_1,24,"",false
+2026-044_q2_5_1,25,"",false
+2026-044_q2_5_1,26,"",false
+2026-044_q2_5_1,28,"",false
+2026-044_q2_5_1,29,"",false
+2026-044_q2_5_1,30,"",false
+2026-044_q2_5_1,31,"",false
+2026-044_q2_5_1,32,"",false
+2026-044_q2_5_1,34,"",false
+2026-044_q2_5_1,35,"",false
+2026-044_q2_5_1,36,"",false
+2026-044_q2_5_1,37,"",false
+2026-044_q2_5_1,38,"",false
+2026-044_q2_5_1,39,"",false
+2026-044_q2_5_1,40,"",false
+2026-044_q2_5_1,41,"",false
+2026-044_q2_5_1,42,"",false
+2026-044_q2_5_1,43,"",false
+2026-044_q2_5_1,44,"",false
+2026-044_q2_5_1,45,"",false
+2026-044_q2_5_1,46,"",false
+2026-044_q2_5_1,47,"",false
+2026-044_q2_5_1,48,"",false
+2026-044_q2_5_1,49,"",false
+2026-044_q2_5_1,50,"",false
+2026-044_q2_5_1,51,"",false
+2026-044_q2_5_1,52,"",false
+2026-044_q2_5_1,53,"",false
+2026-044_q2_5_1,54,"",false
+2026-044_q2_5_1,55,"",false
+2026-044_q2_5_1,56,"",false
+2026-044_q2_5_1,57,"",false
+2026-044_q2_5_1,58,"",false
+2026-044_q2_5_1,59,"",false
+2026-044_q2_5_1,60,"",false
+2026-044_q2_5_1,61,"",false
+2026-044_q2_5_1,62,"",false
+2026-044_q2_5_1,63,"",false
+2026-044_q2_5_1,64,"",false
+2026-044_q2_5_1,65,"",false
+2026-044_q2_5_1,66,"",false
+2026-044_q2_5_1,67,"",false
+2026-044_q2_5_1,68,"",false
+2026-044_q2_5_1,69,"",false
+2026-044_q2_5_1,70,"",false
+2026-044_q2_5_1,71,"",false
+2026-044_q2_5_1,72,"",false
+2026-044_q2_5_1,73,"",false
+2026-044_q2_5_1,74,"",false
+2026-044_q2_5_1,75,"",false
+2026-044_q2_5_1,76,"",false
+2026-044_q2_5_1,77,"",false
+2026-044_q2_5_1,78,"",false
+2026-044_q2_5_1,79,"",false
+2026-044_q2_5_1,80,"",false
+2026-044_q2_5_1,81,"",false
+2026-044_q2_5_1,82,"",false
+2026-044_q2_5_1,83,"",false
+2026-044_q2_5_1,84,"",false
+2026-044_q2_5_1,85,"",false
+2026-044_q2_5_1,86,"",false
+2026-044_q2_5_1,87,"",false
+2026-044_q2_5_1,88,"",false
+2026-044_q2_5_1,89,"",false
+2026-044_q2_5_1,90,"",false
+2026-044_q2_5_1,91,"",false
+2026-044_q2_5_1,92,"",false
+2026-044_q2_5_1,93,"",false
+2026-044_q2_5_1,94,"",false
+2026-044_q2_5_1,95,"",false
+2026-044_q2_5_1,96,"",false
+2026-044_q2_5_1,97,"",false
+2026-044_q2_5_1,98,"",false
+2026-044_q2_5_1,99,"",false
+2026-044_q2_5_1,100,"",false
+2026-044_q2_6,1,Very optimistic,false
+2026-044_q2_6,2,Somewhat optimistic,false
+2026-044_q2_6,3,Neither optimistic or pessimistic,false
+2026-044_q2_6,4,Somewhat pessimistic,false
+2026-044_q2_6,5,Very pessimistic,false
+2026-044_q2_7,1,Very fairly,false
+2026-044_q2_7,2,Somewhat fairly,false
+2026-044_q2_7,3,Somewhat unfairly,false
+2026-044_q2_7,4,Very unfairly,false
+2026-044_q2_8,1,$30 per hour,false
+2026-044_q2_8,2,$5 per hour,false
+2026-044_q2_9,1,$50 per hour,false
+2026-044_q2_9,2,Eliminate the minimum wage,false
+2026-044_q3_1,1,Republicans,false
+2026-044_q3_1,2,Democrats,false
+2026-044_q3_1,3,Don't know,false
+2026-044_q3_10,1,Never,false
+2026-044_q3_10,2,Rarely,false
+2026-044_q3_10,3,Sometimes,false
+2026-044_q3_10,4,Often,false
+2026-044_q3_10,5,Always,false
+2026-044_q3_11,1,Never,false
+2026-044_q3_11,2,Rarely,false
+2026-044_q3_11,3,Sometimes,false
+2026-044_q3_11,4,Often,false
+2026-044_q3_11,5,Always,false
+2026-044_q3_12,1,Strongly agree,false
+2026-044_q3_12,2,Somewhat agree,false
+2026-044_q3_12,3,Neither agree nor disagree,false
+2026-044_q3_12,4,Somewhat disagree,false
+2026-044_q3_12,5,Strongly disagree,false
+2026-044_q3_13,1,Strongly agree,false
+2026-044_q3_13,2,Somewhat agree,false
+2026-044_q3_13,3,Neither agree nor disagree,false
+2026-044_q3_13,4,Somewhat disagree,false
+2026-044_q3_13,5,Strongly disagree,false
+2026-044_q3_14,1,A great deal,false
+2026-044_q3_14,2,A moderate amount,false
+2026-044_q3_14,3,Only a little,false
+2026-044_q3_14,4,Not at all,false
+2026-044_q3_14,5,Don't know,false
+2026-044_q3_15,1,Strongly support,false
+2026-044_q3_15,2,Somewhat support,false
+2026-044_q3_15,3,Neither support nor oppose,false
+2026-044_q3_15,4,Somewhat oppose,false
+2026-044_q3_15,5,Strongly oppose,false
+2026-044_q3_16,1,Extremely important,false
+2026-044_q3_16,2,Very important,false
+2026-044_q3_16,3,Somewhat important,false
+2026-044_q3_16,4,Not too important,false
+2026-044_q3_16,5,Not at all important,false
+2026-044_q3_17,1,Very worried,false
+2026-044_q3_17,2,Somewhat worried,false
+2026-044_q3_17,3,Not very worried,false
+2026-044_q3_17,4,Not at all worried,false
+2026-044_q3_18,1,A great deal,false
+2026-044_q3_18,2,A moderate amount,false
+2026-044_q3_18,3,Only a little,false
+2026-044_q3_18,4,Not at all,false
+2026-044_q3_18,5,Don't know,false
+2026-044_q3_19,1,A great deal,false
+2026-044_q3_19,2,A moderate amount,false
+2026-044_q3_19,3,Only a little,false
+2026-044_q3_19,4,Not at all,false
+2026-044_q3_19,5,Don't know,false
+2026-044_q3_2,1,Republicans,false
+2026-044_q3_2,2,Democrats,false
+2026-044_q3_2,3,Don't know,false
+2026-044_q3_20,1,An unexpired U.S. passport in your current legal name,false
+2026-044_q3_20,2,A certified copy of your birth certificate in your current legal name,false
+2026-044_q3_20,3,A certificate of naturalization or certificate of citizenship in your current legal name,false
+2026-044_q3_20,4,"An enhanced REAL ID that indicates U.S. citizenship (available in Michigan, Minnesota, New York, Vermont, and Washington)",false
+2026-044_q3_20,5,None of the above,false
+2026-044_q3_20,6,Not sure,false
+2026-044_q3_20,7,I am not a U.S. citizen,false
+2026-044_q3_20,8,Prefer not to respond,false
+2026-044_q3_21,1,"A president who is unchecked, but there is strong economic growth",false
+2026-044_q3_21,2,"A president who is checked, but there is weaker economic growth",false
+2026-044_q3_22,1,A president who is unchecked and there is strong economic growth,false
+2026-044_q3_22,2,A president who is unchecked and there is weak economic growth,false
+2026-044_q3_22,3,A president who is checked and there is strong economic growth,false
+2026-044_q3_22,4,A president who is checked and there is weak economic growth,false
+2026-044_q3_23,1,Strongly disagree,false
+2026-044_q3_23,2,Disagree,false
+2026-044_q3_23,3,Neither disagree nor agree,false
+2026-044_q3_23,4,Agree,false
+2026-044_q3_23,5,Strongly agree,false
+2026-044_q3_23,6,Prefer not to reply,false
+2026-044_q3_23,7,Do not know,false
+2026-044_q3_24,1,"Yes, in the last year",false
+2026-044_q3_24,2,"Yes, in the last 2-5 years",false
+2026-044_q3_24,3,"Yes, in the last 6-10 years",false
+2026-044_q3_24,4,"Yes, more than 10 years ago",false
+2026-044_q3_24,5,No,false
+2026-044_q3_24,6,Prefer not to reply,false
+2026-044_q3_24,7,Do not know,false
+2026-044_q3_25,1,Some groups more than others,false
+2026-044_q3_25,2,All groups about equally,false
+2026-044_q3_25,3,Not sure,false
+2026-044_q3_26,1,A light bulb that suddenly turns on,false
+2026-044_q3_26,2,A seed that gets nurtured and grows over time,false
+2026-044_q3_27,1,Strongly Oppose,false
+2026-044_q3_27,2,Oppose,false
+2026-044_q3_27,3,Neutral,false
+2026-044_q3_27,4,Support,false
+2026-044_q3_27,5,Strongly Support,false
+2026-044_q3_28,1,Strongly Disagree,false
+2026-044_q3_28,2,Disagree,false
+2026-044_q3_28,3,Neutral,false
+2026-044_q3_28,4,Agree,false
+2026-044_q3_28,5,Strongly Agree,false
+2026-044_q3_29,1,Strongly oppose,false
+2026-044_q3_29,2,Somewhat oppose,false
+2026-044_q3_29,3,Neither oppose nor support,false
+2026-044_q3_29,4,Somewhat support,false
+2026-044_q3_29,5,Strongly support,false
+2026-044_q3_3,1,Very confident,false
+2026-044_q3_3,2,Somewhat confident,false
+2026-044_q3_3,3,Not very confident,false
+2026-044_q3_3,4,Not at all confident,false
+2026-044_q3_30,1,Very unfeasible,false
+2026-044_q3_30,2,Somewhat unfeasible,false
+2026-044_q3_30,3,Neither unfeasible or feasible,false
+2026-044_q3_30,4,Somewhat feasible,false
+2026-044_q3_30,5,Very feasible,false
+2026-044_q3_31,1,Extremely important,false
+2026-044_q3_31,2,Very important,false
+2026-044_q3_31,3,Somewhat important,false
+2026-044_q3_31,4,Not too important,false
+2026-044_q3_31,5,Not at all important,false
+2026-044_q3_32,1,Strongly agree,false
+2026-044_q3_32,2,Somewhat agree,false
+2026-044_q3_32,3,Neither agree nor disagree,false
+2026-044_q3_32,4,Somewhat disagree,false
+2026-044_q3_32,5,Strongly disagree,false
+2026-044_q3_33,1,Strongly prefer requiring documentary proof of citizenship,false
+2026-044_q3_33,2,Somewhat prefer requiring documentary proof of citizenship,false
+2026-044_q3_33,3,Somewhat prefer allowing citizens to attest to their citizenship without documentary proof,false
+2026-044_q3_33,4,Strongly prefer allowing citizens to attest to their citizenship without documentary proof,false
+2026-044_q3_33,5,Not sure,false
+2026-044_q3_4_1,1,1,false
+2026-044_q3_4_1,2,2,false
+2026-044_q3_4_1,3,3,false
+2026-044_q3_4_1,4,4,false
+2026-044_q3_4_1,5,5,false
+2026-044_q3_4_1,6,6,false
+2026-044_q3_4_2,1,1,false
+2026-044_q3_4_2,2,2,false
+2026-044_q3_4_2,3,3,false
+2026-044_q3_4_2,4,4,false
+2026-044_q3_4_2,5,5,false
+2026-044_q3_4_2,6,6,false
+2026-044_q3_4_3,1,1,false
+2026-044_q3_4_3,2,2,false
+2026-044_q3_4_3,3,3,false
+2026-044_q3_4_3,4,4,false
+2026-044_q3_4_3,5,5,false
+2026-044_q3_4_3,6,6,false
+2026-044_q3_4_4,1,1,false
+2026-044_q3_4_4,2,2,false
+2026-044_q3_4_4,3,3,false
+2026-044_q3_4_4,4,4,false
+2026-044_q3_4_4,5,5,false
+2026-044_q3_4_4,6,6,false
+2026-044_q3_4_5,1,1,false
+2026-044_q3_4_5,2,2,false
+2026-044_q3_4_5,3,3,false
+2026-044_q3_4_5,4,4,false
+2026-044_q3_4_5,5,5,false
+2026-044_q3_4_5,6,6,false
+2026-044_q3_4_6,1,1,false
+2026-044_q3_4_6,2,2,false
+2026-044_q3_4_6,3,3,false
+2026-044_q3_4_6,4,4,false
+2026-044_q3_4_6,5,5,false
+2026-044_q3_4_6,6,6,false
+2026-044_q3_5,1,State legislature,false
+2026-044_q3_5,2,U.S. House/U.S. Senate,false
+2026-044_q3_5,3,Governor,false
+2026-044_q3_5,4,Mayor,false
+2026-044_q3_6,1,Daily access,false
+2026-044_q3_6,2,Weekly access,false
+2026-044_q3_6,3,Periodic access,false
+2026-044_q3_6,4,No access,false
+2026-044_q3_7,1,Daily access,false
+2026-044_q3_7,2,Weekly access,false
+2026-044_q3_7,3,Periodic access,false
+2026-044_q3_7,4,No access,false
+2026-044_q3_8,1,Strongly support,false
+2026-044_q3_8,2,Somewhat support,false
+2026-044_q3_8,3,Neutral,false
+2026-044_q3_8,4,Somewhat oppose,false
+2026-044_q3_8,5,Strongly oppose,false
+2026-044_q3_8,6,Don't know,false
+2026-044_q3_9,1,Strongly support,false
+2026-044_q3_9,2,Somewhat support,false
+2026-044_q3_9,3,Neutral,false
+2026-044_q3_9,4,Somewhat oppose,false
+2026-044_q3_9,5,Strongly oppose,false
+2026-044_q3_9,6,Don't know,false
+2026-044_q4_1,1,I strongly support Donald Trump and the MAGA movement,false
+2026-044_q4_1,2,"I'm a conservative Republican who cares most about traditional issues like limited government, family values, and a stro",false
+2026-044_q4_1,3,I'm not loyal to either party- I vote for common-sense candidates who will help people like me make ends meet,false
+2026-044_q4_1,4,I'm an independent-minded voter who values fiscal responsibility and stability,false
+2026-044_q4_1,5,I'm a normal Democrat who believes in a practical approach to winning elections in order to help those in need,false
+2026-044_q4_1,6,I'm a Democrat who thinks the party needs to stand up to Trump and protect our democracy,false
+2026-044_q4_1,7,"I'm a progressive who thinks Democrats need to be bolder and fight for real, transformative change",false
+2026-044_q4_1,8,None of the above,false
+2026-044_q4_10,1,Strongly disagree,false
+2026-044_q4_10,2,Disagree,false
+2026-044_q4_10,3,Neither disagree or agree,false
+2026-044_q4_10,4,Agree,false
+2026-044_q4_10,5,Strongly agree,false
+2026-044_q4_11,1,Yes,false
+2026-044_q4_11,2,No,false
+2026-044_q4_11,3,Not sure / Haven't heard of it,false
+2026-044_q4_12,1,Very confident,false
+2026-044_q4_12,2,Somewhat confident,false
+2026-044_q4_12,3,Not very confident,false
+2026-044_q4_12,4,Not at all confident,false
+2026-044_q4_13,1,I have tried them and liked them,false
+2026-044_q4_13,2,I have tried them but disliked them,false
+2026-044_q4_13,3,I have not tried them but am interested in them,false
+2026-044_q4_13,4,I have not tried them and am not interested in them,false
+2026-044_q4_14,1,Extremely interested,false
+2026-044_q4_14,2,Very interested,false
+2026-044_q4_14,3,Moderately interested,false
+2026-044_q4_14,4,Slightly interested,false
+2026-044_q4_14,5,Not at all interested,false
+2026-044_q4_15,1,US Citizen (Born in the US),false
+2026-044_q4_15,2,US Citizen (Naturalized),false
+2026-044_q4_15,3,Lawful Permanent Resident (Green card holder),false
+2026-044_q4_15,4,"Visa holder (Student visa, work visa, tourist visa, etc. )",false
+2026-044_q4_15,5,No legal status,false
+2026-044_q4_15,7,Prefer not to answer,false
+2026-044_q4_16,1,Excellent,false
+2026-044_q4_16,2,Very Good,false
+2026-044_q4_16,3,Good,false
+2026-044_q4_16,4,Fair,false
+2026-044_q4_16,5,Poor,false
+2026-044_q4_17,1,Strongly disagree,false
+2026-044_q4_17,2,Disagree,false
+2026-044_q4_17,3,Somewhat disagree,false
+2026-044_q4_17,4,Neutral,false
+2026-044_q4_17,5,Somewhat agree,false
+2026-044_q4_17,6,Agree,false
+2026-044_q4_17,7,Strongly agree,false
+2026-044_q4_18,1,1- I hate this idea,false
+2026-044_q4_18,2,2,false
+2026-044_q4_18,3,3,false
+2026-044_q4_18,4,4,false
+2026-044_q4_18,5,5,false
+2026-044_q4_18,6,6,false
+2026-044_q4_18,7,7- I love this idea,false
+2026-044_q4_19,1,Individuals are fully responsible for their health behaviors,false
+2026-044_q4_19,2,Individuals are mostly responsible for their health behaviors but government has some responsibility,false
+2026-044_q4_19,3,Individuals and government are equally responsible,false
+2026-044_q4_19,4,Government is mostly responsible but individuals bear some responsibility,false
+2026-044_q4_19,5,Government is fully responsible for people's health behaviors,false
+2026-044_q4_2,1,We should welcome AI data centers because they bring jobs and investment to our communities,false
+2026-044_q4_2,2,"We should limit AI data centers because they use too much electricity, land, and water",false
+2026-044_q4_2,3,Not sure,false
+2026-044_q4_20,1,Yes - a lot of responsibility,false
+2026-044_q4_20,2,Yes - some responsibility,false
+2026-044_q4_20,3,No - not at all,false
+2026-044_q4_20,4,I'm not sure,false
+2026-044_q4_21,1,Seeking an electoral advantage for their party,false
+2026-044_q4_21,2,Prioritizing election security,false
+2026-044_q4_21,3,Prioritizing voter access,false
+2026-044_q4_21,4,Responding to what their voters want to hear,false
+2026-044_q4_22,1,Increase criminal penalties for submitting fraudulent ballots,false
+2026-044_q4_22,2,"Require mail ballots to be received, rather than just postmarked, by Election Day",false
+2026-044_q4_22,3,Notify voters of ballot problems so they can fix them before rejection,false
+2026-044_q4_22,4,Provide more funding and training for election offices that process mail ballots,false
+2026-044_q4_23,1,Distance or transportation to a provider,false
+2026-044_q4_23,2,"Cost, lack of insurance coverage, or long wait times for an appointment",false
+2026-044_q4_23,3,Lack of housing or child care,false
+2026-044_q4_23,4,No providers or clinics available in my area,false
+2026-044_q4_23,5,Lack of culturally appropriate care,false
+2026-044_q4_23,6,Limited telehealth access or internet connectivity,false
+2026-044_q4_23,7,Distrust of the healthcare system or stigma from my community,false
+2026-044_q4_23,8,None of the above / Have not sought out behavioral health services,false
+2026-044_q4_24,1,Providers understood my cultural background and values,false
+2026-044_q4_24,2,I was able to receive care in my preferred language,false
+2026-044_q4_24,3,Services were available within a reasonable distance,false
+2026-044_q4_24,4,I felt respected and free from judgement by providers,false
+2026-044_q4_24,5,I was involved in decisions about my own treatment plan,false
+2026-044_q4_24,6,Follow-up or continuing care was easy to access,false
+2026-044_q4_24,7,Virtual/telehealth options were available and worked well for me,false
+2026-044_q4_24,8,None of the above / Have not used behavioral health services,false
+2026-044_q4_25,1,Hard work,false
+2026-044_q4_25,2,Growing up in a wealthy family,false
+2026-044_q4_25,3,Race or ethnicity,false
+2026-044_q4_25,4,Luck,false
+2026-044_q4_25,5,Natural talent,false
+2026-044_q4_25,6,None of the above,false
+2026-044_q4_26,1,Personal experiences,false
+2026-044_q4_26,2,Conversations with family and friends,false
+2026-044_q4_26,3,Social media,false
+2026-044_q4_26,4,Newspapers or online news websites,false
+2026-044_q4_26,5,Official statistics or research,false
+2026-044_q4_26,6,TV or radio,false
+2026-044_q4_26,7,None of the above,false
+2026-044_q4_27,1,Much less likely,false
+2026-044_q4_27,2,Somewhat less likely,false
+2026-044_q4_27,3,Neither more likely or less likely,false
+2026-044_q4_27,4,Somewhat more likely,false
+2026-044_q4_27,5,Much more likely,false
+2026-044_q4_28,1,Very unlikely,false
+2026-044_q4_28,2,Somewhat unlikely,false
+2026-044_q4_28,3,Neither likely nor unlikely,false
+2026-044_q4_28,4,Somewhat likely,false
+2026-044_q4_28,5,Very likely,false
+2026-044_q4_29,1,No shutdown is acceptable; compromise immediately,false
+2026-044_q4_29,2,1-2 weeks,false
+2026-044_q4_29,3,3-4 weeks,false
+2026-044_q4_29,4,1-2 months,false
+2026-044_q4_29,5,Indefinitely; as long as it takes,false
+2026-044_q4_3,1,Very unlikely,false
+2026-044_q4_3,2,Somewhat unlikely,false
+2026-044_q4_3,3,Neither likely nor unlikely,false
+2026-044_q4_3,4,Somewhat likely,false
+2026-044_q4_3,5,Very likely,false
+2026-044_q4_3,6,Not sure,false
+2026-044_q4_30,1,No shutdown is acceptable; compromise immediately,false
+2026-044_q4_30,2,1-2 weeks,false
+2026-044_q4_30,3,3-4 weeks,false
+2026-044_q4_30,4,1-2 months,false
+2026-044_q4_30,5,Indefinitely; as long as it takes,false
+2026-044_q4_31,1,"No, I feel less free to speak my mind than I used to",false
+2026-044_q4_31,2,"Yes, I feel as free to speak my mind as I used to",false
+2026-044_q4_32,1,This sort of talk is evitable and has always been present in American politics,false
+2026-044_q4_32,2,This sort of talk is a sign of the breakdown of American democracy,false
+2026-044_q4_32,3,This sort of talk should be banned by the government,false
+2026-044_q4_32,4,This sort of talk is childish but ultimately harmless,false
+2026-044_q4_32,5,This sort of talk is not something I want to listen to,false
+2026-044_q4_32,6,This sort of talk is necessary because of the actions of other politicians,false
+2026-044_q4_32,7,This sort of talk is a sign of the strength and health of American democracy,false
+2026-044_q4_32,8,None of the above,false
+2026-044_q4_4,1,Never,false
+2026-044_q4_4,2,Rarely,false
+2026-044_q4_4,3,Sometimes,false
+2026-044_q4_4,4,Often,false
+2026-044_q4_4,5,Very often,false
+2026-044_q4_5,1,Should remain completely politically neutral,false
+2026-044_q4_5,2,Should mostly remain neutral,false
+2026-044_q4_5,3,It depends on the issue,false
+2026-044_q4_5,4,Is mostly appropriate to speak out,false
+2026-044_q4_5,5,It is definitely appropriate to speak out,false
+2026-044_q4_6,1,It would not affect me at all,false
+2026-044_q4_6,2,It would affect me a little,false
+2026-044_q4_6,3,"It would make me somewhat uncomfortable, but I would keep my doctor",false
+2026-044_q4_6,4,"It would make me very uncomfortable, but I would keep my doctor",false
+2026-044_q4_6,5,I would consider finding a different doctor,false
+2026-044_q4_7,1,"Temporarily stayed with a relative, friend, or couch surfing until I found other housing",false
+2026-044_q4_7,2,"Stayed in an enclosed area/space with a roof which is not meant for human habitation, such as an abandoned building, car or truck, van, encampment or tent, or unconverted garage, attic, or basement",false
+2026-044_q4_7,3,Temporarily stayed at a hotel or motel without a permanent home to return to,false
+2026-044_q4_7,4,Stayed in an RV or camper,false
+2026-044_q4_7,5,"Stayed in an outdoor location such as street, sidewalk or alley, bus or train stop, campground or woods, park bench or riverbed, under bridge or overpass",false
+2026-044_q4_7,6,"Stayed in short-term transitional housing (e.g., a shelter, group home, or halfway house)",false
+2026-044_q4_7,7,None of the above,false
+2026-044_q4_8,1,"Voted in a national or local election (e.g., presidential, midterm, city council, school board)",false
+2026-044_q4_8,2,"Put up a political sign, wore a political button, or posted on social media about a political issue",false
+2026-044_q4_8,3,"Attended a political protest, march, or rally",false
+2026-044_q4_8,4,"Contacted a public official or attended a political forum (e.g., a local government meeting)",false
+2026-044_q4_8,5,Donated to a political candidate or a social cause you care about,false
+2026-044_q4_8,6,Worked or cooperated with others to try to solve a problem affecting your city or neighborhood,false
+2026-044_q4_8,7,None of the above,false
+2026-044_q4_9,1,Strongly disagree,false
+2026-044_q4_9,2,Disagree,false
+2026-044_q4_9,3,Neither disagree or agree,false
+2026-044_q4_9,4,Agree,false
+2026-044_q4_9,5,Strongly agree,false
+2026-044_q5_1,1,Strongly agree,false
+2026-044_q5_1,2,Agree,false
+2026-044_q5_1,3,Neither agree nor disagree,false
+2026-044_q5_1,4,Disagree,false
+2026-044_q5_1,5,Strongly disagree,false
+2026-044_q5_10,1,Yes,false
+2026-044_q5_10,2,No,false
+2026-044_q5_10,3,Prefer Not to Say,false
+2026-044_q5_11,1,"Yes, even if they are currently serving a sentence",false
+2026-044_q5_11,2,"Yes, but only after they have completed their sentence",false
+2026-044_q5_11,3,No,false
+2026-044_q5_11,4,Neither / no opinion,false
+2026-044_q5_12,1,Very familiar - I have read or consulted them,false
+2026-044_q5_12,2,Somewhat familiar - I have heard of them but not read them in detail,false
+2026-044_q5_12,3,Not very familiar- I have only a vague sense of what they recommend,false
+2026-044_q5_12,4,Not at all familiar- this is the first I am hearing of them,false
+2026-044_q5_13,1,A great deal,false
+2026-044_q5_13,2,Somewhat,false
+2026-044_q5_13,3,A little,false
+2026-044_q5_13,4,Not at all,false
+2026-044_q5_13,5,Not sure,false
+2026-044_q5_14,1,Very useful,false
+2026-044_q5_14,2,Somewhat useful,false
+2026-044_q5_14,3,Not very useful,false
+2026-044_q5_14,4,Not at all useful,false
+2026-044_q5_14,5,Not sure,false
+2026-044_q5_15,1,Strongly oppose,false
+2026-044_q5_15,2,Somewhat oppose,false
+2026-044_q5_15,3,Neither support nor oppose,false
+2026-044_q5_15,4,Somewhat support,false
+2026-044_q5_15,5,Strongly support,false
+2026-044_q5_16,1,"Served in a war zone, or have you ever served in a noncombat job that exposed you to war-related casualties (for example, as a medic or on graves registration duty)",false
+2026-044_q5_16,2,"Witnessed a situation in which someone was seriously injured or killed, or witnessed a situation in which you feared someone would be seriously injured or killed",false
+2026-044_q5_16,3,None of the above,false
+2026-044_q5_16,4,Prefer not to respond,false
+2026-044_q5_16,5,"Been in a serious car accident, or a serious accident at work or somewhere else",false
+2026-044_q5_16,6,"Been in a major natural or technological disaster, such as a fire, tornado, hurricane, flood, earthquake, or chemical spill",false
+2026-044_q5_16,7,"Had a life-threatening illness such as cancer, a heart attack, leukemia, AIDS, multiple sclerosis, etc.",false
+2026-044_q5_16,8,"As a child, before the age of 18, been physically punished or beaten by a parent, caretaker, or teacher so that: you were very frightened; or you thought you would be injured; or you received bruises, cuts, welts, lumps or other injuries",false
+2026-044_q5_16,9,"Not including any punishments or beatings you already reported in the previous response option, have you ever been attacked, beaten, or mugged by anyone, including friends, family members or strangers",false
+2026-044_q5_16,10,Someone made or pressured you into having some type of unwanted sexual contact. Note: By sexual contact we mean any contact between someone else and your private parts or between you and some else's private parts,false
+2026-044_q5_16,11,"Been in any other situation in which you were seriously injured, or have you ever been in any other situation in which you feared you might be seriously injured or killed",false
+2026-044_q5_16,12,"Had a close family member or friend die violently, for example, in a serious car crash, mugging, or attack",false
+2026-044_q5_17,1,Hardly ever,false
+2026-044_q5_17,2,Sometimes,false
+2026-044_q5_17,3,Often,false
+2026-044_q5_18,1,A great deal of confidence,false
+2026-044_q5_18,2,A fair amount of confidence,false
+2026-044_q5_18,3,Not too much confidence,false
+2026-044_q5_18,4,No confidence at all,false
+2026-044_q5_19,1,A great deal of confidence,false
+2026-044_q5_19,2,A fair amount of confidence,false
+2026-044_q5_19,3,Not too much confidence,false
+2026-044_q5_19,4,No confidence at all,false
+2026-044_q5_2,1,Strongly agree,false
+2026-044_q5_2,2,Agree,false
+2026-044_q5_2,3,Neither agree nor disagree,false
+2026-044_q5_2,4,Disagree,false
+2026-044_q5_2,5,Strongly disagree,false
+2026-044_q5_20,1,Yes,false
+2026-044_q5_20,2,No,false
+2026-044_q5_20,3,Prefer not to answer,false
+2026-044_q5_21,1,Yes,false
+2026-044_q5_21,2,No,false
+2026-044_q5_21,3,Prefer not to answer,false
+2026-044_q5_22,1,Paperless Post,false
+2026-044_q5_22,2,Evite,false
+2026-044_q5_22,3,Partiful,false
+2026-044_q5_22,4,Greenvelope,false
+2026-044_q5_22,5,Eventbrite,false
+2026-044_q5_22,6,Canva,false
+2026-044_q5_22,7,AI Tools,false
+2026-044_q5_22,8,Other,false
+2026-044_q5_22,9,N/A I would not send out invitations for a party,false
+2026-044_q5_23,1,Physical invites by hand or by mail,false
+2026-044_q5_23,2,Email,false
+2026-044_q5_23,3,Text message / iMessage,false
+2026-044_q5_23,4,WhatsApp,false
+2026-044_q5_23,5,Facebook Messenger,false
+2026-044_q5_23,6,Other social media platform,false
+2026-044_q5_23,7,"Event management platform (Partiful, Paperless Post, Evite etc)",false
+2026-044_q5_23,8,N/A I haven't sent invitations for a party in past 12 months,false
+2026-044_q5_24,1,Not at all concerned,false
+2026-044_q5_24,2,A little bit concerned,false
+2026-044_q5_24,3,Somewhat concerned,false
+2026-044_q5_24,4,Fairly concerned,false
+2026-044_q5_24,5,Extremely concerned,false
+2026-044_q5_25,1,Aggressive driving,false
+2026-044_q5_25,2,Distracted driving,false
+2026-044_q5_25,3,Driving under the influence of alcohol,false
+2026-044_q5_25,4,Driving under the influence of cannabis,false
+2026-044_q5_25,5,Driving under the influence of substances other than alcohol or cannabis,false
+2026-044_q5_25,6,Lack of occupant protection (such as not wearing a seatbelt or not wearing a helmet),false
+2026-044_q5_25,7,Speeding,false
+2026-044_q5_26,1,Strongly support,false
+2026-044_q5_26,2,Support,false
+2026-044_q5_26,3,Neither support nor oppose,false
+2026-044_q5_26,4,Oppose,false
+2026-044_q5_26,5,Strongly oppose,false
+2026-044_q5_27,1,Very likely,false
+2026-044_q5_27,2,Likely,false
+2026-044_q5_27,3,Neither likely nor unlikely,false
+2026-044_q5_27,4,Unlikely,false
+2026-044_q5_27,5,Very unlikely,false
+2026-044_q5_27,6,Other,false
+2026-044_q5_28,1,Very hard,false
+2026-044_q5_28,2,Hard,false
+2026-044_q5_28,3,Somewhat hard,false
+2026-044_q5_28,4,Not very hard,false
+2026-044_q5_28,5,Not hard at all,false
+2026-044_q5_28,6,Don't know,false
+2026-044_q5_29,1,Healthy foods are too expensive.,false
+2026-044_q5_29,2,None of the above.,false
+2026-044_q5_29,3,There aren't a lot of healthy food choices at the stores where I usually shop.,false
+2026-044_q5_29,4,"Stores or food pantries with healthy foods are too far away, hard to reach, or I don't have a car or other transportation to reach them.",false
+2026-044_q5_29,5,I don't have enough time to cook or shop for healthy foods.,false
+2026-044_q5_29,6,I don't know how to cook healthy foods.,false
+2026-044_q5_29,7,I don't know which foods are considered healthy foods.,false
+2026-044_q5_29,8,I or my family don't like the taste of healthy foods.,false
+2026-044_q5_29,9,Some of the traditional foods in my family are not very healthy.,false
+2026-044_q5_29,10,I'm not sure I qualify for food assistance programs like food stamps (also known as SNAP or EBT) or WIC that help me buy healthy foods.,false
+2026-044_q5_3,1,Strongly disagree,false
+2026-044_q5_3,2,Disagree,false
+2026-044_q5_3,3,Neither agree nor disagree,false
+2026-044_q5_3,4,Agree,false
+2026-044_q5_3,5,Strongly agree,false
+2026-044_q5_30,1,Never,false
+2026-044_q5_30,2,1 time in the past month,false
+2026-044_q5_30,3,2-3 times in the past month,false
+2026-044_q5_30,4,1-2 times per week,false
+2026-044_q5_30,5,3-6 times per week,false
+2026-044_q5_30,6,1 time per day,false
+2026-044_q5_30,7,2-3 times per day,false
+2026-044_q5_30,8,4-5 times per day,false
+2026-044_q5_30,9,6 or more times per day,false
+2026-044_q5_30,10,Don't know,false
+2026-044_q5_31,1,No,false
+2026-044_q5_31,2,"Yes, I try to avoid eating ultra-processed foods",false
+2026-044_q5_31,3,"Yes, I never eat any ultra-processed foods",false
+2026-044_q5_31,4,"Yes, I try to eat ultra-processed foods",false
+2026-044_q5_31,5,"Yes, I only ever eat ultra-processed foods",false
+2026-044_q5_31,6,Don't know,false
+2026-044_q5_32,1,They genuinely cared and helped without a second thought,false
+2026-044_q5_32,2,They felt it was the right thing to do in the moment,false
+2026-044_q5_32,3,Hard to say- people do things for all kinds of reasons,false
+2026-044_q5_32,4,They probably wanted to look good in front of others nearby,false
+2026-044_q5_32,5,They probably expected some kind of acknowledgment or reciprocation,false
+2026-044_q5_33,1,They genuinely didn't notice or were completely preoccupied,false
+2026-044_q5_33,2,They probably noticed but were dealing with something genuinely pressing,false
+2026-044_q5_33,3,Hard to say- people do things for all kinds of reasons,false
+2026-044_q5_33,4,They probably noticed but helping strangers just isn't something they think to do,false
+2026-044_q5_33,5,They probably noticed and simply didn't feel it was their concern,false
+2026-044_q5_4,1,Strongly disagree,false
+2026-044_q5_4,2,Disagree,false
+2026-044_q5_4,3,Neither agree nor disagree,false
+2026-044_q5_4,4,Agree,false
+2026-044_q5_4,5,Strongly agree,false
+2026-044_q5_5,1,Strongly agree,false
+2026-044_q5_5,2,Agree,false
+2026-044_q5_5,3,Disagree,false
+2026-044_q5_5,4,Strongly disagree,false
+2026-044_q5_5,5,Neither agree nor disagree,false
+2026-044_q5_6,1,Yes,false
+2026-044_q5_6,2,No,false
+2026-044_q5_7,1,Completely agree,false
+2026-044_q5_7,2,Agree,false
+2026-044_q5_7,3,Disagree,false
+2026-044_q5_7,4,Completely disagree,false
+2026-044_q5_7,5,None of the above,false
+2026-044_q5_8,1,Completely agree,false
+2026-044_q5_8,2,Agree,false
+2026-044_q5_8,3,Disagree,false
+2026-044_q5_8,4,Completely disagree,false
+2026-044_q5_8,5,None of the above,false
+2026-044_q5_9,1,Yes,false
+2026-044_q5_9,2,No,false
+2026-044_q5_9,3,Prefer not to respond,false
