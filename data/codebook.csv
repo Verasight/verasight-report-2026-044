@@ -219,7 +219,7 @@ question_id,option_id,option_label,is_missing
 2026-044_q2_12,4,11-20 years,false
 2026-044_q2_12,5,More than 20 years,false
 2026-044_q2_13,1,The federal government has basically no ability to lower prices,false
-2026-044_q2_13,2,"The federal government has the ability to slow down the spike in prices, but it does not have the ability to get prices",false
+2026-044_q2_13,2,"The federal government has the ability to slow down the spike in prices, but it does not have the ability to get prices back down to where they were before the spike",false
 2026-044_q2_13,3,The federal government has the ability to get prices back down to where they were before the spike,false
 2026-044_q2_14,1,Yes,false
 2026-044_q2_14,2,No,false
@@ -281,7 +281,7 @@ question_id,option_id,option_label,is_missing
 2026-044_q2_24,3,A few times a year,false
 2026-044_q2_24,4,"Only for major events (e.g., Presidential elections, Olympics, World Cup, etc.)",false
 2026-044_q2_24,5,I have never placed trades on event contract platforms.,false
-2026-044_q2_25,1,"Purchase similar products from a state-licensed marijuana dispensary, including if that requires traveling out of my sta",false
+2026-044_q2_25,1,"Purchase similar products from a state-licensed marijuana dispensary, including if that requires traveling out of my state due to local laws",false
 2026-044_q2_25,2,Purchase from informal or unregulated sources that are local,false
 2026-044_q2_25,3,Stop using these types of products,false
 2026-044_q2_25,4,Switch to another intoxicating substance instead,false
@@ -330,105 +330,105 @@ question_id,option_id,option_label,is_missing
 2026-044_q2_33,5,Strongly disagree,false
 2026-044_q2_4,1,Good thing for the U.S.,false
 2026-044_q2_4,2,Bad thing for the U.S.,false
-2026-044_q2_5_1,0,"",false
-2026-044_q2_5_1,1,"",false
-2026-044_q2_5_1,2,"",false
-2026-044_q2_5_1,3,"",false
-2026-044_q2_5_1,4,"",false
-2026-044_q2_5_1,5,"",false
-2026-044_q2_5_1,6,"",false
-2026-044_q2_5_1,7,"",false
-2026-044_q2_5_1,8,"",false
-2026-044_q2_5_1,9,"",false
-2026-044_q2_5_1,10,"",false
-2026-044_q2_5_1,11,"",false
-2026-044_q2_5_1,12,"",false
-2026-044_q2_5_1,13,"",false
-2026-044_q2_5_1,14,"",false
-2026-044_q2_5_1,15,"",false
-2026-044_q2_5_1,16,"",false
-2026-044_q2_5_1,17,"",false
-2026-044_q2_5_1,18,"",false
-2026-044_q2_5_1,19,"",false
-2026-044_q2_5_1,20,"",false
-2026-044_q2_5_1,21,"",false
-2026-044_q2_5_1,22,"",false
-2026-044_q2_5_1,23,"",false
-2026-044_q2_5_1,24,"",false
-2026-044_q2_5_1,25,"",false
-2026-044_q2_5_1,26,"",false
-2026-044_q2_5_1,28,"",false
-2026-044_q2_5_1,29,"",false
-2026-044_q2_5_1,30,"",false
-2026-044_q2_5_1,31,"",false
-2026-044_q2_5_1,32,"",false
-2026-044_q2_5_1,34,"",false
-2026-044_q2_5_1,35,"",false
-2026-044_q2_5_1,36,"",false
-2026-044_q2_5_1,37,"",false
-2026-044_q2_5_1,38,"",false
-2026-044_q2_5_1,39,"",false
-2026-044_q2_5_1,40,"",false
-2026-044_q2_5_1,41,"",false
-2026-044_q2_5_1,42,"",false
-2026-044_q2_5_1,43,"",false
-2026-044_q2_5_1,44,"",false
-2026-044_q2_5_1,45,"",false
-2026-044_q2_5_1,46,"",false
-2026-044_q2_5_1,47,"",false
-2026-044_q2_5_1,48,"",false
-2026-044_q2_5_1,49,"",false
-2026-044_q2_5_1,50,"",false
-2026-044_q2_5_1,51,"",false
-2026-044_q2_5_1,52,"",false
-2026-044_q2_5_1,53,"",false
-2026-044_q2_5_1,54,"",false
-2026-044_q2_5_1,55,"",false
-2026-044_q2_5_1,56,"",false
-2026-044_q2_5_1,57,"",false
-2026-044_q2_5_1,58,"",false
-2026-044_q2_5_1,59,"",false
-2026-044_q2_5_1,60,"",false
-2026-044_q2_5_1,61,"",false
-2026-044_q2_5_1,62,"",false
-2026-044_q2_5_1,63,"",false
-2026-044_q2_5_1,64,"",false
-2026-044_q2_5_1,65,"",false
-2026-044_q2_5_1,66,"",false
-2026-044_q2_5_1,67,"",false
-2026-044_q2_5_1,68,"",false
-2026-044_q2_5_1,69,"",false
-2026-044_q2_5_1,70,"",false
-2026-044_q2_5_1,71,"",false
-2026-044_q2_5_1,72,"",false
-2026-044_q2_5_1,73,"",false
-2026-044_q2_5_1,74,"",false
-2026-044_q2_5_1,75,"",false
-2026-044_q2_5_1,76,"",false
-2026-044_q2_5_1,77,"",false
-2026-044_q2_5_1,78,"",false
-2026-044_q2_5_1,79,"",false
-2026-044_q2_5_1,80,"",false
-2026-044_q2_5_1,81,"",false
-2026-044_q2_5_1,82,"",false
-2026-044_q2_5_1,83,"",false
-2026-044_q2_5_1,84,"",false
-2026-044_q2_5_1,85,"",false
-2026-044_q2_5_1,86,"",false
-2026-044_q2_5_1,87,"",false
-2026-044_q2_5_1,88,"",false
-2026-044_q2_5_1,89,"",false
-2026-044_q2_5_1,90,"",false
-2026-044_q2_5_1,91,"",false
-2026-044_q2_5_1,92,"",false
-2026-044_q2_5_1,93,"",false
-2026-044_q2_5_1,94,"",false
-2026-044_q2_5_1,95,"",false
-2026-044_q2_5_1,96,"",false
-2026-044_q2_5_1,97,"",false
-2026-044_q2_5_1,98,"",false
-2026-044_q2_5_1,99,"",false
-2026-044_q2_5_1,100,"",false
+2026-044_q2_5_1,0,,false
+2026-044_q2_5_1,1,,false
+2026-044_q2_5_1,2,,false
+2026-044_q2_5_1,3,,false
+2026-044_q2_5_1,4,,false
+2026-044_q2_5_1,5,,false
+2026-044_q2_5_1,6,,false
+2026-044_q2_5_1,7,,false
+2026-044_q2_5_1,8,,false
+2026-044_q2_5_1,9,,false
+2026-044_q2_5_1,10,,false
+2026-044_q2_5_1,11,,false
+2026-044_q2_5_1,12,,false
+2026-044_q2_5_1,13,,false
+2026-044_q2_5_1,14,,false
+2026-044_q2_5_1,15,,false
+2026-044_q2_5_1,16,,false
+2026-044_q2_5_1,17,,false
+2026-044_q2_5_1,18,,false
+2026-044_q2_5_1,19,,false
+2026-044_q2_5_1,20,,false
+2026-044_q2_5_1,21,,false
+2026-044_q2_5_1,22,,false
+2026-044_q2_5_1,23,,false
+2026-044_q2_5_1,24,,false
+2026-044_q2_5_1,25,,false
+2026-044_q2_5_1,26,,false
+2026-044_q2_5_1,28,,false
+2026-044_q2_5_1,29,,false
+2026-044_q2_5_1,30,,false
+2026-044_q2_5_1,31,,false
+2026-044_q2_5_1,32,,false
+2026-044_q2_5_1,34,,false
+2026-044_q2_5_1,35,,false
+2026-044_q2_5_1,36,,false
+2026-044_q2_5_1,37,,false
+2026-044_q2_5_1,38,,false
+2026-044_q2_5_1,39,,false
+2026-044_q2_5_1,40,,false
+2026-044_q2_5_1,41,,false
+2026-044_q2_5_1,42,,false
+2026-044_q2_5_1,43,,false
+2026-044_q2_5_1,44,,false
+2026-044_q2_5_1,45,,false
+2026-044_q2_5_1,46,,false
+2026-044_q2_5_1,47,,false
+2026-044_q2_5_1,48,,false
+2026-044_q2_5_1,49,,false
+2026-044_q2_5_1,50,,false
+2026-044_q2_5_1,51,,false
+2026-044_q2_5_1,52,,false
+2026-044_q2_5_1,53,,false
+2026-044_q2_5_1,54,,false
+2026-044_q2_5_1,55,,false
+2026-044_q2_5_1,56,,false
+2026-044_q2_5_1,57,,false
+2026-044_q2_5_1,58,,false
+2026-044_q2_5_1,59,,false
+2026-044_q2_5_1,60,,false
+2026-044_q2_5_1,61,,false
+2026-044_q2_5_1,62,,false
+2026-044_q2_5_1,63,,false
+2026-044_q2_5_1,64,,false
+2026-044_q2_5_1,65,,false
+2026-044_q2_5_1,66,,false
+2026-044_q2_5_1,67,,false
+2026-044_q2_5_1,68,,false
+2026-044_q2_5_1,69,,false
+2026-044_q2_5_1,70,,false
+2026-044_q2_5_1,71,,false
+2026-044_q2_5_1,72,,false
+2026-044_q2_5_1,73,,false
+2026-044_q2_5_1,74,,false
+2026-044_q2_5_1,75,,false
+2026-044_q2_5_1,76,,false
+2026-044_q2_5_1,77,,false
+2026-044_q2_5_1,78,,false
+2026-044_q2_5_1,79,,false
+2026-044_q2_5_1,80,,false
+2026-044_q2_5_1,81,,false
+2026-044_q2_5_1,82,,false
+2026-044_q2_5_1,83,,false
+2026-044_q2_5_1,84,,false
+2026-044_q2_5_1,85,,false
+2026-044_q2_5_1,86,,false
+2026-044_q2_5_1,87,,false
+2026-044_q2_5_1,88,,false
+2026-044_q2_5_1,89,,false
+2026-044_q2_5_1,90,,false
+2026-044_q2_5_1,91,,false
+2026-044_q2_5_1,92,,false
+2026-044_q2_5_1,93,,false
+2026-044_q2_5_1,94,,false
+2026-044_q2_5_1,95,,false
+2026-044_q2_5_1,96,,false
+2026-044_q2_5_1,97,,false
+2026-044_q2_5_1,98,,false
+2026-044_q2_5_1,99,,false
+2026-044_q2_5_1,100,,false
 2026-044_q2_6,1,Very optimistic,false
 2026-044_q2_6,2,Somewhat optimistic,false
 2026-044_q2_6,3,Neither optimistic or pessimistic,false
