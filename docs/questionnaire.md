@@ -6,305 +6,482 @@ Source report: <https://reports.verasight.io/reports/omnibus-2026-044>
 
 How comfortable would you be using an AI chatbot to help you decide which candidate to vote for in the upcoming 2026 midterm elections?
 
+Filter: nan
+
 ## 2026-044_q1_10
 
+As you may know, tobacco companies are forbidden from advertising cigarettes on television and digital streaming services.
 Which of the following industries, if any, should also be forbidden from advertising their products on television and digital streaming services? (Select all that apply)
+
+Filter: nan
 
 ## 2026-044_q1_11
 
+Prediction markets are online platforms that allow people to bet money on the likelihood of future events happening. These events can include the outcomes of elections and even pop-culture events like whether a specific movie will win an Academy Award.
 In the past 12 months, how often have you bet money or gambled on outcomes in a prediction market (e.g., Polymarket, Kalshi, PredictIt, Robinhood, Crypto.com, Rithmm)?
+
+Filter: nan
 
 ## 2026-044_q1_12
 
 Which topics do you bet on when you use prediction markets? (Select all that apply)
 
+Filter: If Prediction markets are online platforms that allow people to bet money on the likelihood of futur... Not at all Is Not Selected
+
 ## 2026-044_q1_13
 
 Which of the following activities, if any, would you consider to be a form of "gambling?" For the purposes of this question, "gambling" means "the activity of playing games of chance for money, or placing wagers on the outcome of future events." (Select all that apply)
+
+Filter: nan
 
 ## 2026-044_q1_14
 
 How would you finish this statement: Betting money, or investing in the possible outcome of everyday events (like political elections) should...
 
+Filter: nan
+
 ## 2026-044_q1_15
 
 Compared to 3-5 years ago, how would you describe your interest in rodeos and Western U.S. culture today?
+
+Filter: nan
 
 ## 2026-044_q1_16
 
 Which best describes your experience with the TV show Yellowstone?
 
+Filter: nan
+
 ## 2026-044_q1_19
 
 Do you think gambling regulations in the United States should be made more strict, less strict, or kept about the same?
+
+Filter: nan
 
 ## 2026-044_q1_2
 
 How concerned are you that AI bots, rather than real people, are answering surveys used to inform government policy and business decisions?
 
+Filter: nan
+
 ## 2026-044_q1_20
 
 Do you think gambling should primarily be regulated by the federal government, on a state-by-state basis, by individual municipalities (cities and towns), or should it not be regulated at all?
+
+Filter: nan
 
 ## 2026-044_q1_21
 
 How important is it for women to be represented in leadership positions?
 
+Filter: nan
+
 ## 2026-044_q1_22
 
 If you were choosing a college program today, which of the following would matter most to you?
+
+Filter: nan
 
 ## 2026-044_q1_23
 
 When using AI chatbots to inform yourself about politics, what best describes your reason for doing so? (Select all that apply)
 
+Filter: nan
+
 ## 2026-044_q1_24
 
 Thinking back to ages 10-17, if a mobile app had existed to help you stick with a prescribed health treatment plan (such as asthma care), which of the following game-style features would have most motivated you to use it regularly? (Select up to two)
+
+Filter: nan
 
 ## 2026-044_q1_25
 
 Thinking back to ages 10-17, if a mobile app had existed to help you stick with a prescribed health treatment plan (such as asthma care), which of these app features would have most helped you actually follow your treatment plan consistently? (Select up to two)
 
+Filter: nan
+
 ## 2026-044_q1_26
 
 Do you use an ad-blocker on your main computer (the computer you use the most for your personal browsing and shopping)?
 
+Filter: nan
+
 ## 2026-044_q1_27
 
+Online tracking refers to companies collecting data about what you do online, across websites or apps.
 For the following statement about online tracking, please indicate your agreement or disagreement: "I am concerned about my online activities being tracked."
+
+Filter: nan
 
 ## 2026-044_q1_28
 
+Advances in technology, including in artificial intelligence, enable certain smartphone apps to record users' emotions and identify whether they are focused on work, relaxing, or scrolling social media. Some people think that such information is very sensitive, while others think it is not very sensitive.
 How sensitive do you find such information compared to the content of conversations you have on your phone?
+
+Filter: nan
 
 ## 2026-044_q1_29
 
 To what extent do you disagree or agree with the following statement: "When an AI system generates false and harmful political content, it should be treated as an autonomous speaker under freedom of speech principles rather than as a tool used by humans."
 
+Filter: nan
+
 ## 2026-044_q1_3
 
 Which movie will win the Oscar for Best Picture this year?
 
+Filter: nan
+
 ## 2026-044_q1_30_1
 
+Who bears the most responsibility for harmful political content generated by AI systems?
 (Drag options into order from 1-most responsible to 4-least responsible) - The person who generated the content using AI
+
+Filter: nan
 
 ## 2026-044_q1_30_2
 
+Who bears the most responsibility for harmful political content generated by AI systems?
 (Drag options into order from 1-most responsible to 4-least responsible) - The technology company that developed the AI system
+
+Filter: nan
 
 ## 2026-044_q1_30_3
 
+Who bears the most responsibility for harmful political content generated by AI systems?
 (Drag options into order from 1-most responsible to 4-least responsible) - he AI system itself
+
+Filter: nan
 
 ## 2026-044_q1_30_4
 
+Who bears the most responsibility for harmful political content generated by AI systems?
 (Drag options into order from 1-most responsible to 4-least responsible) - The platform where the content was posted
+
+Filter: nan
 
 ## 2026-044_q1_31
 
 On a scale from 1 to 7, where 1 means strongly disagree and 7 means strongly agree, please let us know if you find that extreme weather events and conditions are disrupting your normal daily activities.
 
+Filter: nan
+
 ## 2026-044_q1_32
 
+You might have heard that generative artificial intelligence (AI) could negatively affect our environment because of the energy and water used by data centers.
 On a scale from 1 to 7, where 1 means not concerned at all and 7 means very concerned, please tell us if you are worried about this technological development's impact on our environment.
+
+Filter: nan
 
 ## 2026-044_q1_33
 
 How much confidence, if any, do you have in journalists who work for their own website/social media account to act in the best interests of the public?
 
+Filter: nan
+
 ## 2026-044_q1_34
 
 Do you subscribe to any Substacks that mostly focus on news and politics?
+
+Filter: nan
 
 ## 2026-044_q1_4
 
 Do you currently have any investments in the stock market? (Select all that apply)
 
+Filter: nan
+
 ## 2026-044_q1_5
 
 How have you used AI when it comes to managing your finances and/or investing? (Select all that apply)
+
+Filter: nan
 
 ## 2026-044_q1_6
 
 Besides lowering costs, what are the most important things a health insurance insurance company can do to add value for its members? (Select up to three)
 
+Filter: nan
+
 ## 2026-044_q1_7
 
 Do you personally, or jointly with a spouse, own any type of cryptocurrency, such as Bitcoin or Ethereum?
+
+Filter: nan
 
 ## 2026-044_q1_8
 
 Would you ever consider owning any type of cryptocurrency, such as Bitcoin or Ethereum?
 
+Filter: If Do you personally, or jointly with a spouse, own any type of cryptocurrency, such as Bitcoin or E... No Is Selected
+
 ## 2026-044_q1_9
 
+Which of the following statements about online prediction markets comes closest to your views, even if none are exactly right?
 For the purposes of this question, an online prediction market refers to internet and mobile platforms (e.g., Kalshi, Polymarket, Predictit) where people can wager on the outcome of future events (like elections, sports, celebrity news, etc.).
+
+Filter: nan
 
 ## 2026-044_q2_1
 
 Have you ever been a victim of a crime where you were physically injured with violence?
 
+Filter: nan
+
 ## 2026-044_q2_10
 
 Suppose you were seeing information about economic inflation in the news. How would you prefer to see this kind of information presented:
+
+Filter: nan
 
 ## 2026-044_q2_11
 
 When thinking about the economy, which information would you be more interested to know:
 
+Filter: nan
+
 ## 2026-044_q2_12
 
 Prices for common household goods obviously change from year to year. If you had to guess, in the past 50 years, how many years saw prices decrease from the previous year? (In other words, how many years had a negative inflation rate?)
 
+Filter: nan
+
 ## 2026-044_q2_13
 
+At various points in U.S. history, prices of common goods increased very quickly (in other words, prices "spiked"). When this type of spike occurs, members of the federal government— including the president and/or members of the U.S. Congress— often propose ways of addressing it.
 Which comes closest to your view about the federal government's (meaning, the president and/or U.S. Congress) ability to address spikes in prices:
+
+Filter: nan
 
 ## 2026-044_q2_14
 
 Do you believe that Social Security will still be around in 40 years?
 
+Filter: nan
+
 ## 2026-044_q2_15
 
+As you may have heard the USA Men's Ice Hockey team accepted an invitation from President Donald Trump to attend the State of the Union.
 Do you approve or disapprove of their decision?
+
+Filter: nan
 
 ## 2026-044_q2_16
 
+Think about a potential government program that would guarantee a job to any American who wants one. This program would provide people with stable, family-sustaining work that addresses national or community needs while helping them build skills and gain experience for future employment. The program would be funded by a 5 percent income tax increase on those earning over $200,000 per year.
 Would you support or oppose creating a program like this?
+
+Filter: nan
 
 ## 2026-044_q2_17
 
+Think about a potential government program that would guarantee a job to any American who wants one. This program would provide people with stable, family-sustaining work that addresses national or community needs while helping them build skills and gain experience for future employment. The program would be funded by a 5 percent income tax increase on those earning over $1,000,000 per year.
 Would you support or oppose creating a program like this?
+
+Filter: nan
 
 ## 2026-044_q2_18
 
 Have you ever taken paid leave from your job for any of the following reasons? (Select all that apply)
 
+Filter: nan
+
 ## 2026-044_q2_19
 
 If the United States were to pass federal paid family leave legislation, for what reasons should a worker be able to take leave? (Select all that apply)
+
+Filter: nan
 
 ## 2026-044_q2_2
 
 How often do you use apps like DoorDash, UberEats, Postmates, or GrubHub to order meals from restaurants? (Please do not count grocery delivery; just meals.)
 
+Filter: nan
+
 ## 2026-044_q2_20
 
 Taking into account all aspects of your life, how important is your job to you?
 
+Filter: nan
+
 ## 2026-044_q2_21
 
+Here are two different ways of looking at your job. Some people get a sense of identity from their job. For other people, their job is just what they do for a living.
 Which of these best describes the way you usually feel about your job?
+
+Filter: nan
 
 ## 2026-044_q2_22
 
 To what extent do you agree or disagree with the following statement: "People should provide financial support to their incarcerated family members during their incarceration period."
 
+Filter: nan
+
 ## 2026-044_q2_23
 
+Some incarcerated individuals work "prison jobs" during their incarceration period, such as facility maintenance or food service within the prisons. Currently, the salary for these prison jobs rarely exceeds $1.00 per hour.
 Should these people be eligible to earn the federal minimum wage of $7.25 per hour for working prison jobs?
+
+Filter: nan
 
 ## 2026-044_q2_24
 
+Event contract platforms, also referred to as prediction markets, allow users to buy and sell contracts based on the outcome of real-world events.
 On average, how often do you place trades on event contract platforms like Kalshi or Polymarket?
+
+Filter: nan
 
 ## 2026-044_q2_25
 
+Congress has considered changes to federal hemp law that would restrict or eliminate certain intoxicating hemp-derived THC products starting in November 2026. Non-intoxicating hemp products like CBD will remain legal. These include products such as delta-8 THC, THCA flower, THC-infused gummies, vapes, and THC-9 beverages that are derived from hemp but can produce intoxicating effects similar to marijuana. These products are often found at gas stations, "cannabis" stores, liquor stores or smoke shops.
 When intoxicating hemp-derived THC products are no longer legally available outside of state-licensed marijuana dispensaries (which may not be available in your state) what will you most likely do?
+
+Filter: nan
 
 ## 2026-044_q2_26
 
 Do you agree or disagree that it would be fair to raise wealth taxes on billionaires?
 
+Filter: nan
+
 ## 2026-044_q2_27
 
+Recently, some small businesses have become more outspoken about political issues. For example, some local businesses now offer special deals and pledge to support federal law enforcement agents working in your community with each purchase.
 Would this make you more likely, less likely, or equally likely to shop at that business?
+
+Filter: nan
 
 ## 2026-044_q2_28
 
+Some local businesses have had to temporarily close because of protests related to federal law enforcement activity in your community. As a result, they are currently relying on donations to stay open.
 How likely would you be to donate to these businesses?
+
+Filter: nan
 
 ## 2026-044_q2_29
 
+In the last two years, have you attended any local government meetings in your community (such as school board, planning commission, or city council)?
 If so, how many?
+
+Filter: nan
 
 ## 2026-044_q2_3
 
 When it comes to tariffs — that is, taxes on imported goods — which of the following comes closest to your view, even if you don't fully agree with either?
 
+Filter: nan
+
 ## 2026-044_q2_30
 
+There's been a lot of recent attention about political conflict in local communities over education, policing, housing, and other issues. How about in your community?
 Over the last few years, would you say:
+
+Filter: nan
 
 ## 2026-044_q2_31
 
+Take a moment to think about what it means to have a purpose in life. When you have the idea in mind, please select the statement below that best describes how you see things.
 Even if none of the statements describe your view perfectly, select the statement you are in closest agreement with.
+
+Filter: nan
 
 ## 2026-044_q2_32
 
 To which extent do you agree with this statement: "If I used AI to help clarify my sense of purpose, the result would still feel like my own."
 
+Filter: nan
+
 ## 2026-044_q2_33
 
 Do you agree or disagree that it would be fair to raise taxes on large corporations?
+
+Filter: nan
 
 ## 2026-044_q2_4
 
 In general, do you think that free trade agreements between the U.S. and other countries have been a ...
 
+Filter: nan
+
 ## 2026-044_q2_5_1
 
+Please rate President Donald Trump on a thermometer that runs from 0 to 100 degrees. Rating above 50 means that you feel favorable and warm toward President Trump.
 Rating below 50 means that you feel unfavorable and cool toward President Trump.
+
+Filter: nan
 
 ## 2026-044_q2_6
 
 How optimistic or pessimistic do you feel about the US economy in the next year?
 
+Filter: nan
+
 ## 2026-044_q2_7
 
 Thinking about the upcoming election, do you believe it will be conducted fairly or unfairly?
+
+Filter: nan
 
 ## 2026-044_q2_8
 
 Would you prefer that the federal minimum wage be $5 per hour or $30 per hour, if you had to choose between only those two possibilities?
 
+Filter: nan
+
 ## 2026-044_q2_9
 
 Would you prefer that the federal minimum wage be eliminated or $50 per hour, if you had to choose between only those two possibilities?
+
+Filter: nan
 
 ## 2026-044_q3_1
 
 Thinking about the upcoming midterm elections, which party do you think will win the most seats in the US House of Representatives?
 
+Filter: nan
+
 ## 2026-044_q3_10
 
 How often do you feel that not enough people understand how you think about politics?
+
+Filter: nan
 
 ## 2026-044_q3_11
 
 How often do you feel that not enough people understand how you think about things in general?
 
+Filter: nan
+
 ## 2026-044_q3_12
 
 To what extent do you agree or disagree with the following statement: "The federal government should pay reparations to state violence victims (such as those wrongfully shot or killed by ICE or police) or their survivors."
+
+Filter: nan
 
 ## 2026-044_q3_13
 
 To what extent do you agree or disagree with the following statement: "The federal government should pay reparations to the survivors/descendants of those enslaved under chattel slavery."
 
+Filter: nan
+
 ## 2026-044_q3_14
 
 How much do you think the health of the natural world (including plants and animals) affects people's health?
 
+Filter: nan
+
 ## 2026-044_q3_15
 
+Nature-based solutions are ways of addressing climate change by restoring the natural world. Examples include planting trees in urban and rural areas, supporting farming practices that restore soil, protecting wetlands and coastlines, and rehabilitating ocean habitats.
 How much do you support or oppose nature-based solutions?
+
+Filter: nan
 
 ## 2026-044_q3_16
 
 How important is the issue of climate change to you personally?
+
+Filter: nan
 
 ## 2026-044_q3_17
 
@@ -314,125 +491,197 @@ How worried are you about climate change?
 
 How much do you think climate change will harm you personally?
 
+Filter: nan
+
 ## 2026-044_q3_19
 
 How much do you think climate change will harm future generations of people?
+
+Filter: nan
 
 ## 2026-044_q3_2
 
 Thinking about the upcoming midterm elections, which party do you think will win the most seats in the US Senate?
 
+Filter: nan
+
 ## 2026-044_q3_20
 
+Some activities require U.S. citizens to provide documentary proof of citizenship in their current legal name. Not all U.S. citizens have this documentation readily available. For example, while many U.S. citizens have driver's licenses, these typically do not indicate citizenship status.
 Do you personally have one or more of the following documents that indicate citizenship? (Select all that apply)
+
+Filter: nan
 
 ## 2026-044_q3_21
 
 Would you rather live in a country with:
 
+Filter: nan
+
 ## 2026-044_q3_22
 
 Over the last 12 months, which do you think best describes the United States?
+
+Filter: nan
 
 ## 2026-044_q3_23
 
 To what extent do you agree or disagree that it is possible the US government would alter its response to a natural disaster to impact the results of an election?
 
+Filter: nan
+
 ## 2026-044_q3_24
 
 Have you been personally affected by a major natural disaster?
+
+Filter: nan
 
 ## 2026-044_q3_25
 
 Do you think that climate change affects some groups more than others, or does it affect all groups about equally?
 
+Filter: nan
+
 ## 2026-044_q3_26
 
 Would you say that having a great idea is more like a light bulb that suddenly turns on, or is it more like a seed that gets nurtured and grows over time?
+
+Filter: nan
 
 ## 2026-044_q3_27
 
 To what extent do you support or oppose having state attorneys general conduct investigations into how food companies make and advertise ultra-processed packaged foods?
 
+Filter: nan
+
 ## 2026-044_q3_28
 
 Please indicate your level of agreement with the following statement: Companies who make ultra-processed foods manipulate the ingredients in their products to make them more addictive.
+
+Filter: nan
 
 ## 2026-044_q3_29
 
 How much do you support or oppose your state requiring electric utilities in the state to produce 100% of their electricity from renewable energy sources (such as wind and solar) by 2050?
 
+Filter: nan
+
 ## 2026-044_q3_3
 
 How confident are you that votes nationwide will be counted as voters intend in the November 2026 election for the U.S. Congress?
+
+Filter: nan
 
 ## 2026-044_q3_30
 
 How feasible or unfeasible do you think it would be for your state to require electric utilities in the state to produce 100% of their electricity from renewable energy sources (such as wind and solar) by 2050?
 
+Filter: nan
+
 ## 2026-044_q3_31
 
 How important do you believe social science research (such as studies on education, social causes of health, crime, economy, and community well-being) is for helping policymakers and community leaders make informed decisions?
+
+Filter: nan
 
 ## 2026-044_q3_32
 
 To what extent do you agree or disagree with following statement: “Investing in social science research helps improve the quality of life for people in the United States.”
 
+Filter: nan
+
 ## 2026-044_q3_33
 
+Recently, some policymakers have proposed a federal law that would require U.S. citizens to provide documentary proof of citizenship— such as a U.S. passport or birth certificate— that matches their current legal name in order to register to vote. Other policymakers disagree. They argue that citizens should instead be required to attest (under penalty of law) that they are U.S. citizens during the voter registration process, without having to provide documentary proof of citizenship.
 Which policy do you prefer for voter registration?
+
+Filter: nan
 
 ## 2026-044_q3_4_1
 
+Please rank how important each of the following career backgrounds are for political candidates running for Congress, where 1 = more important and 6 = less important.
 (Drag options into order from more to less important) - Prosecutor
+
+Filter: nan
 
 ## 2026-044_q3_4_2
 
+Please rank how important each of the following career backgrounds are for political candidates running for Congress, where 1 = more important and 6 = less important.
 (Drag options into order from more to less important) - Military Veteran
+
+Filter: nan
 
 ## 2026-044_q3_4_3
 
+Please rank how important each of the following career backgrounds are for political candidates running for Congress, where 1 = more important and 6 = less important.
 (Drag options into order from more to less important) - Business Executive
+
+Filter: nan
 
 ## 2026-044_q3_4_4
 
+Please rank how important each of the following career backgrounds are for political candidates running for Congress, where 1 = more important and 6 = less important.
 (Drag options into order from more to less important) - School teacher
+
+Filter: nan
 
 ## 2026-044_q3_4_5
 
+Please rank how important each of the following career backgrounds are for political candidates running for Congress, where 1 = more important and 6 = less important.
 (Drag options into order from more to less important) - Nurse
+
+Filter: nan
 
 ## 2026-044_q3_4_6
 
+Please rank how important each of the following career backgrounds are for political candidates running for Congress, where 1 = more important and 6 = less important.
 (Drag options into order from more to less important) - Non-profit Director
+
+Filter: nan
 
 ## 2026-044_q3_5
 
 What political office do you think a local elected prosecutor is most qualified to run for as a next step in a political career?
 
+Filter: nan
+
 ## 2026-044_q3_6
 
 What sort of access do you have to outdoor recreation opportunities in the winter (e.g., skiing, skating, sledding, ice fishing, snowmobiling, etc.)?
+
+Filter: nan
 
 ## 2026-044_q3_7
 
 What sort of access do you have to outdoor recreation opportunities when it's not winter (e.g., biking, backpacking, camping, hiking, sailing, etc.)?
 
+Filter: nan
+
 ## 2026-044_q3_8
 
+Currently, the United States has about 1,800 deployed nuclear weapons. Russia has about the same number and China has about 600.
 Do you support or oppose expanding the US nuclear arsenal?
+
+Filter: nan
 
 ## 2026-044_q3_9
 
+Many experts believe that China is rapidly expanding its nuclear arsenal and will have over 1,000 nuclear weapons by 2030, a few years from now.
 Given this, do you support or oppose expanding the US nuclear arsenal?
+
+Filter: nan
 
 ## 2026-044_q4_1
 
 Which of the following best describes your political views, even if none is exactly correct?
 
+Filter: nan
+
 ## 2026-044_q4_10
 
 Please rate your agreement with the following statement: "I identify as a human being above all else."
+
+Filter: nan
 
 ## 2026-044_q4_11
 
@@ -442,77 +691,121 @@ Do you consider yourself to be a supporter of the Make America Healthy Again (MA
 
 How confident are you that votes nationwide will be counted as voters intend in the November 2026 election for the U.S. Congress?
 
+Filter: nan
+
 ## 2026-044_q4_13
 
+Many programs or advice about health and fitness focus mainly on losing weight or changing how your body looks.
 Which of the following best describes your experience or interest in approaches to improving health, energy, or daily functioning that are not focused on losing weight or changing your body? (For example, programs focused on building strength, increasing energy, improving mobility, or developing sustainable movement habits.)
+
+Filter: nan
 
 ## 2026-044_q4_14
 
 How interested would you be in a mobile app that helps you improve health, energy, and daily functioning without focusing on weight loss or changing your body?
 
+Filter: nan
+
 ## 2026-044_q4_15
 
 What is your current immigration status in the U.S.?
+
+Filter: nan
 
 ## 2026-044_q4_16
 
 In general, would you say your health is:
 
+Filter: nan
+
 ## 2026-044_q4_17
 
 To what extent do you agree or disagree with the following statement: "I feel frustrated that people who are in my political party and think like me are treated unfairly compared to other groups."
+
+Filter: nan
 
 ## 2026-044_q4_18
 
 Please indicate to what extent you hate or love the following idea: Because illegal immigrants pose a threat, we should simply deport them without legal hearings and lawyers.
 
+Filter: nan
+
 ## 2026-044_q4_19
 
+People's health depends in part on their health behaviors — what they eat, how physically active they are, how much sleep they get, whether they smoke, etc.
 Do individuals bear full responsibility for their health behaviors or is government responsible for creating conditions that make it easier to choose healthy behaviors?
+
+Filter: nan
 
 ## 2026-044_q4_2
 
 Which of these statements comes closer to your view?
 
+Filter: nan
+
 ## 2026-044_q4_20
 
 Do you believe that companies have any responsibility for the impact their products have on the health of their customers?
 
+Filter: nan
+
 ## 2026-044_q4_21
 
+Politicians disagree about mail-in voting rules for many reasons.
 Which do you think is the main reason for these disagreements?
+
+Filter: nan
 
 ## 2026-044_q4_22
 
 If your state could make one change to improve how mail-in voting works, which would you prefer?
 
+Filter: nan
+
 ## 2026-044_q4_23
 
 In the past 12 months, which of the following factors prevented you or someone in your household from seeking behavioral health services (mental health or substance use treatment)? (Select all that apply)
+
+Filter: nan
 
 ## 2026-044_q4_24
 
 Thinking about behavioral health services you or someone in your household has used or attempted to use in the 12 months, please indicate whether or not you have experienced each of these situations. (Select all that apply)
 
+Filter: nan
+
 ## 2026-044_q4_25
 
 In your opinion, which of the following factors are important for getting ahead in the United States today? (Select all that apply)
+
+Filter: nan
 
 ## 2026-044_q4_26
 
 Which of the following sources shape your views about economic inequality? (Select all that apply)
 
+Filter: nan
+
 ## 2026-044_q4_27
 
+Recently, some small businesses have become more outspoken about political issues. For example, some local businesses now offer special deals and pledge to support protesters opposing the Trump administration's involvement in your community with each purchase.
 Would this make you more likely, less likely, or equally likely to shop at that business?
+
+Filter: nan
 
 ## 2026-044_q4_28
 
+Some local businesses have gone further, temporarily suspending normal operations to devote their time and resources to supporting these protesters. As a result, they are currently relying on donations to stay open.
 How likely would you be to donate to these businesses?
+
+Filter: nan
 
 ## 2026-044_q4_29
 
+Suppose the Democratic Party controls the presidency and Congress and the Republican Party is threatening a shutdown over a policy issue you care deeply about.
 How many weeks of a federal government shutdown would be acceptable to you if it meant your side was more likely to get what it wanted?
+
+Filter: nan
 
 ## 2026-044_q4_3
 
@@ -520,107 +813,162 @@ If an elected official seeking reelection had refused to follow a decision of th
 
 ## 2026-044_q4_30
 
+Suppose the Republican Party controls the presidency and Congress and the Democratic Party is threatening a shutdown over a policy issue you care deeply about.
 How many weeks of a federal government shutdown would be acceptable to you if it meant your side was more likely to get what it wanted?
+
+Filter: nan
 
 ## 2026-044_q4_31
 
+What about you personally?
 Do you or don't you feel as free to speak your mind as you used to?
 
 ## 2026-044_q4_32
 
+In politics today, we see a great deal of banter between politicians and others, with some of the language used being pretty tough and insulting.
 For instance, in response to a ruling against Trump's tariffs, the president said: "The Supreme Court's ruling on tariffs is deeply disappointing, and I'm ashamed of certain members of the court, absolutely ashamed for not having the courage to do what's right for our country," and that "Evil, American hating Forces are fighting us at the United States Supreme Court." In response, one commentator referred to "Trump's Stupid and Vile Attack on Supreme Court Justices." Regarding this sort of talk, please check all of the following that you agree with. (Select all that apply)
+
+Filter: nan
 
 ## 2026-044_q4_4
 
 How often does the U.S. Supreme Court make you angry?
 
+Filter: nan
+
 ## 2026-044_q4_5
 
 Do you think doctors and public health professionals should remain politically neutral, or is it appropriate for them to speak out on public policy issues related to health?
+
+Filter: nan
 
 ## 2026-044_q4_6
 
 If you learned that your doctor supported a political party different from your own, how would that affect you?
 
+Filter: nan
+
 ## 2026-044_q4_7
 
 Please indicate if you have ever experienced any of the following forms of housing instability. (Select all that apply)
+
+Filter: nan
 
 ## 2026-044_q4_8
 
 Over the past two years have you
 
+Filter: nan
+
 ## 2026-044_q4_9
 
 Please rate your agreement with the following statement: "I identify as an American above all else."
+
+Filter: nan
 
 ## 2026-044_q5_1
 
 Do you agree or disagree with this statement: "The final battle between good and evil is upon us and we must stand with the full armor of God."
 
+Filter: nan
+
 ## 2026-044_q5_10
 
 Do you have a past criminal record?
+
+Filter: nan
 
 ## 2026-044_q5_11
 
 In general, do you think people with past criminal convictions should be eligible to vote?
 
+Filter: nan
+
 ## 2026-044_q5_12
 
+Every five years, the federal government publishes the Dietary Guidelines for Americans, which recommend what Americans should eat and drink to promote health. The most recent edition was released in early 2026 and is represented by an upside-down food pyramid which can be found at realfood.gov.
 Before today, how familiar were you with the new Dietary Guidelines for Americans?
+
+Filter: nan
 
 ## 2026-044_q5_13
 
 How much do you trust that the recommendations in the new Dietary Guidelines for Americans are based on sound scientific evidence?
 
+Filter: nan
+
 ## 2026-044_q5_14
 
 How useful do you think the new Dietary Guidelines for Americans are for helping people decide what to eat?
 
+Filter: nan
+
 ## 2026-044_q5_15
 
+Research shows that food production uses large amounts of water and land and accounts for nearly one-third of global greenhouse gas emissions. Some experts have proposed that in addition to human health, future editions of the Dietary Guidelines should also consider the environmental impact of food when making recommendations.
 How much do you support or oppose considering environmental sustainability in recommendations in the Dietary Guidelines for Americans?
+
+Filter: nan
 
 ## 2026-044_q5_16
 
 Please indicate which of the following experiences have ever happened to you? (Select all that apply)
 
+Filter: nan
+
 ## 2026-044_q5_17
 
 How often do you feel isolated from others, that you lack companionship, or that you are left out?
+
+Filter: nan
 
 ## 2026-044_q5_18
 
 How much confidence, if any, do you have in journalists who work for local news outlets to act in the best interests of the public?
 
+Filter: nan
+
 ## 2026-044_q5_19
 
 How much confidence, if any, do you have in journalists who work for national news outlets to act in the best interests of the public?
+
+Filter: nan
 
 ## 2026-044_q5_2
 
 Do you agree or disagree with this statement: "Standing up for truth is more important than having empathy."
 
+Filter: nan
+
 ## 2026-044_q5_20
 
 In the last 5 years, was there a period of time when you were using cannabis daily or almost daily for at least 1 month?
+
+Filter: nan
 
 ## 2026-044_q5_21
 
 In the last 5 years, have you had periods of severe nausea (i.e., feeling sick to your stomach), vomiting (i.e., throwing up), or abdominal pain (i.e., stomach pain)?
 
+Filter: nan
+
 ## 2026-044_q5_22
 
 If you were organizing a birthday party for yourself, which of the following would you be most likely to use to design & send out invitations?
+
+Filter: nan
 
 ## 2026-044_q5_23
 
 In the past 12 months, which of the following platforms have you used to send an invitation/invite guests to an event you organized (birthday, baby shower, retirement party etc)?
 
+Filter: nan
+
 ## 2026-044_q5_24
 
 How concerned are you about traffic crashes and injuries in your community?
+
+Filter: nan
 
 ## 2026-044_q5_25
 
@@ -628,61 +976,96 @@ In your opinion, which of the following driving behaviors is the biggest risk to
 
 ## 2026-044_q5_26
 
+Recently, ICE and Border Patrol have been met with protests when they conduct immigration enforcement.
 Do you support or oppose protests against ICE and Border Patrol actions?
+
+Filter: nan
 
 ## 2026-044_q5_27
 
 If ICE or Border Patrol were to conduct immigration enforcement in your community, how likely or unlikely are you to participate in a protest against their actions?
 
+Filter: nan
+
 ## 2026-044_q5_28
 
+The following question is about potential challenges to eating healthy foods - foods that support your health and well-being. Healthy foods include things like fruits, vegetables, whole grains, beans, nuts, yogurt, and fish. These foods can be fresh, frozen, or canned; and don't have to be organic. Less healthy foods include foods that are highly processed, pre-packaged, and can be high in salt, starch, sugar, and/or unhealthy fats.
 Thinking about the last 12 months, how hard was it for you or your household to regularly get and eat healthy foods that support your well-being?
+
+Filter: nan
 
 ## 2026-044_q5_29
 
+The following question is about potential challenges to eating healthy foods - foods that support your health and well-being. Healthy foods include things like fruits, vegetables, whole grains, beans, nuts, yogurt, and fish. These foods can be fresh, frozen, or canned; and don't have to be organic. Less healthy foods include foods that are highly processed, pre-packaged, and can be high in salt, starch, sugar, and/or unhealthy fats. People have different reasons for eating or not eating healthy foods.
 Which, if any, of the following reasons were true for you or your household in the last 12 months. (Select all that apply)
+
+Filter: nan
 
 ## 2026-044_q5_3
 
 Do you agree or disagree with this statement: "Emphasizing empathy in public life has done more harm than good."
 
+Filter: nan
+
 ## 2026-044_q5_30
 
+Over the past month, how often did you drink sweetened beverages including fruit drinks, aguas frescas, regular soda, sweetened sports or energy drinks, sweetened coffee or tea, or sweetened waters? Do not include diet/artificially-sweetened or sugar-free beverages, such as diet or zero soda, diet or zero sports drinks, diet or zero energy drinks, diet coffee, or diet or zero teas. Do not include 100% fruit juice.
 Do not include coffee or tea that you have added sugar to yourself.
+
+Filter: nan
 
 ## 2026-044_q5_31
 
 Do you think about whether a food is ultra-processed when deciding whether or not to eat it?
 
+Filter: nan
+
 ## 2026-044_q5_32
 
+Imagine you witness a stranger help an elderly person carry heavy bags up a flight of stairs without being asked.
 What would you think is most likely going on?
+
+Filter: nan
 
 ## 2026-044_q5_33
 
+Imagine you witness someone walk past a person who has dropped and scattered their belongings across a busy sidewalk without stopping to help.
 What would you think is most likely going on?
+
+Filter: nan
 
 ## 2026-044_q5_4
 
 Do you agree or disagree with this statement: "Empathy — feeling and identifying with the suffering of others — is a moral good that society should encourage."
 
+Filter: nan
+
 ## 2026-044_q5_5
 
 Do you agree or disagree with this statement: "Hospitals should test all newborns for prenatal exposure to illicit drugs."
+
+Filter: nan
 
 ## 2026-044_q5_6
 
 Have you ever called child protective services or a child abuse hotline to report suspected maltreatment?
 
+Filter: nan
+
 ## 2026-044_q5_7
 
 Do you agree or disagree with this statement: "The U.S. government should declare America a Christian nation."
+
+Filter: nan
 
 ## 2026-044_q5_8
 
 Do you agree or disagree with this statement: "Being Christian is an important part of being truly American."
 
+Filter: nan
+
 ## 2026-044_q5_9
 
 Have you ever been arrested by the police?
 
+Filter: nan

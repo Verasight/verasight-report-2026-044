@@ -30,7 +30,7 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q1_12,9,Global Politics,0.1038437370827092,10.38,17.448215622507444,16,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-12
 2026-044_q1_12,10,Pop Culture,0.19192972876243716,19.19,32.24875554265832,26,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-12
 2026-044_q1_12,11,Tech,0.1683014209137629,16.83,28.278638309586405,21,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-12
-2026-044_q1_13,1,"Buying a lottery ticket (e.g., Powerball, MegaMillions)",0.7200322418546775,72.0,720.0322418546931,745,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-13
+2026-044_q1_13,1,"Buying a lottery ticket (e.g., Powerball, MegaMillions)",0.7200322418546775,72,720.0322418546931,745,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-13
 2026-044_q1_13,2,None of the above,0.11162712236889248,11.16,111.62712236889489,96,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-13
 2026-044_q1_13,3,Buying a scratch tickets,0.7080159863546105,70.8,708.0159863546257,733,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-13
 2026-044_q1_13,4,Playing Daily Fantasy Sports with a prize pool (games where users set lineups of professional athletes that accure points for one game or slate of games).,0.6547826626045342,65.48,654.7826626045484,662,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-13
@@ -71,7 +71,7 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q1_21,2,Somewhat important,0.2094876238059424,20.95,209.48762380594692,210,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-21
 2026-044_q1_21,3,Not too important,0.07801675031351589,7.8,78.01675031351758,69,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-21
 2026-044_q1_21,4,Not at all important,0.03880581280430841,3.88,38.80581280430925,33,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-21
-2026-044_q1_21,5,Not sure / don't know,0.05998209306193034,6.0,59.982093061931636,45,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-21
+2026-044_q1_21,5,Not sure / don't know,0.05998209306193034,6,59.982093061931636,45,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-21
 2026-044_q1_22,1,A clear path to increasing my income and advancing my career,0.25019378994754154,25.02,250.19378994754697,260,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-22
 2026-044_q1_22,2,A schedule that fits around my job and family responsibilities,0.14082426664469905,14.08,140.82426664470208,128,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-22
 2026-044_q1_22,3,"Learning how to use AI and emerging technologies in practical, job-relevant ways",0.06348401703855615,6.35,63.484017038557525,67,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-22
@@ -107,7 +107,7 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q1_27,4,Neither agree nor disagree,0.1437680092799889,14.38,143.76800927999201,133,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-27
 2026-044_q1_27,5,Slightly agree,0.24339683788132815,24.34,243.39683788133343,241,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-27
 2026-044_q1_27,6,Agree,0.2281414691814117,22.81,228.14146918141662,240,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-27
-2026-044_q1_27,7,Strongly agree,0.28003282240355953,28.0,280.0328224035656,281,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-27
+2026-044_q1_27,7,Strongly agree,0.28003282240355953,28,280.0328224035656,281,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-27
 2026-044_q1_28,1,A lot more sensitive than the content of my phone conversations,0.2404393773568953,24.04,240.4393773569005,235,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-28
 2026-044_q1_28,2,Somewhat more sensitive than the content of my phone conversations,0.19217874718730718,19.22,192.17874718731133,196,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-28
 2026-044_q1_28,3,About as sensitive as the content of my phone conversations,0.4312140108910916,43.12,431.21401089110094,436,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-28
@@ -131,22 +131,22 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q1_3,9,Sentimental Value,0.00525425254919119,0.53,5.254252549191303,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-3
 2026-044_q1_3,10,Train Dreams,0.010100572526632769,1.01,10.100572526632988,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-3
 2026-044_q1_3,11,I really don't know,0.519802357533654,51.98,519.8023575336653,532,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-3
-2026-044_q1_30_1,1,1,0.4269281503544422,42.69,426.9281503544514,442,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_1
-2026-044_q1_30_1,2,2,0.2507139253776163,25.07,250.71392537762168,244,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_1
-2026-044_q1_30_1,3,3,0.16819682346722536,16.82,168.196823467229,160,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_1
-2026-044_q1_30_1,4,4,0.15416110080071624,15.42,154.16110080071957,154,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_1
-2026-044_q1_30_2,1,1,0.33076935800896484,33.08,330.769358008972,324,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_2
-2026-044_q1_30_2,2,2,0.28763488560916173,28.76,287.63488560916795,288,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_2
-2026-044_q1_30_2,3,3,0.263174447300662,26.32,263.1744473006677,263,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_2
-2026-044_q1_30_2,4,4,0.11842130908121144,11.84,118.421309081214,125,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_2
-2026-044_q1_30_3,1,1,0.11879293724562348,11.88,118.79293724562605,116,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_3
-2026-044_q1_30_3,2,2,0.13677763559990386,13.68,136.7776355999068,139,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_3
-2026-044_q1_30_3,3,3,0.23154984948717125,23.15,231.54984948717626,232,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_3
-2026-044_q1_30_3,4,4,0.5128795776673015,51.29,512.8795776673126,513,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_3
-2026-044_q1_30_4,1,1,0.12350955439096953,12.35,123.5095543909722,118,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_4
-2026-044_q1_30_4,2,2,0.3248735534133182,32.49,324.8735534133252,329,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_4
-2026-044_q1_30_4,3,3,0.33707887974494144,33.71,337.0788797449487,345,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_4
-2026-044_q1_30_4,4,4,0.21453801245077087,21.45,214.5380124507755,208,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30_4
+2026-044_q1_30_1,1,1,0.4269281503544422,42.69,426.9281503544514,442,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_1,2,2,0.2507139253776163,25.07,250.71392537762168,244,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_1,3,3,0.16819682346722536,16.82,168.196823467229,160,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_1,4,4,0.15416110080071624,15.42,154.16110080071957,154,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_2,1,1,0.33076935800896484,33.08,330.769358008972,324,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_2,2,2,0.28763488560916173,28.76,287.63488560916795,288,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_2,3,3,0.263174447300662,26.32,263.1744473006677,263,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_2,4,4,0.11842130908121144,11.84,118.421309081214,125,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_3,1,1,0.11879293724562348,11.88,118.79293724562605,116,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_3,2,2,0.13677763559990386,13.68,136.7776355999068,139,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_3,3,3,0.23154984948717125,23.15,231.54984948717626,232,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_3,4,4,0.5128795776673015,51.29,512.8795776673126,513,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_4,1,1,0.12350955439096953,12.35,123.5095543909722,118,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_4,2,2,0.3248735534133182,32.49,324.8735534133252,329,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_4,3,3,0.33707887974494144,33.71,337.0788797449487,345,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
+2026-044_q1_30_4,4,4,0.21453801245077087,21.45,214.5380124507755,208,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-30
 2026-044_q1_31,1,1- Strongly disagree,0.160324252711206,16.03,160.32425271120948,159,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-31
 2026-044_q1_31,2,2- Disagree,0.13162912965237109,13.16,131.62912965237393,134,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-31
 2026-044_q1_31,3,3- Slightly disagree,0.08753293927113165,8.75,87.53293927113354,80,false,https://reports.verasight.io/reports/omnibus-2026-044#q-1-31
@@ -219,7 +219,7 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q2_12,4,11-20 years,0.03782071367691765,3.78,37.820713676917805,38,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-12
 2026-044_q2_12,5,More than 20 years,0.03658766812616411,3.66,36.58766812616426,43,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-12
 2026-044_q2_13,1,The federal government has basically no ability to lower prices,0.13259978580358742,13.26,132.59978580358796,128,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-13
-2026-044_q2_13,2,"The federal government has the ability to slow down the spike in prices, but it does not have the ability to get prices",0.5998813498352704,59.99,599.8813498352729,600,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-13
+2026-044_q2_13,2,"The federal government has the ability to slow down the spike in prices, but it does not have the ability to get prices back down to where they were before the spike",0.5998813498352704,59.99,599.8813498352729,600,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-13
 2026-044_q2_13,3,The federal government has the ability to get prices back down to where they were before the spike,0.2675188643611422,26.75,267.5188643611433,272,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-13
 2026-044_q2_14,1,Yes,0.2904487771222837,29.04,290.44877712228487,282,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-14
 2026-044_q2_14,2,No,0.347142490926855,34.71,347.14249092685645,346,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-14
@@ -281,7 +281,7 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q2_24,3,A few times a year,0.051819097539259486,5.18,51.8190975392597,43,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-24
 2026-044_q2_24,4,"Only for major events (e.g., Presidential elections, Olympics, World Cup, etc.)",0.019242861174399162,1.92,19.24286117439924,19,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-24
 2026-044_q2_24,5,I have never placed trades on event contract platforms.,0.8756376455924256,87.56,875.6376455924292,893,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-24
-2026-044_q2_25,1,"Purchase similar products from a state-licensed marijuana dispensary, including if that requires traveling out of my sta",0.15736488774221322,15.74,157.36488774221385,148,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-25
+2026-044_q2_25,1,"Purchase similar products from a state-licensed marijuana dispensary, including if that requires traveling out of my state due to local laws",0.15736488774221322,15.74,157.36488774221385,148,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-25
 2026-044_q2_25,2,Purchase from informal or unregulated sources that are local,0.08643891903444705,8.64,86.4389190344474,81,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-25
 2026-044_q2_25,3,Stop using these types of products,0.0409885219292019,4.1,40.98852192920207,37,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-25
 2026-044_q2_25,4,Switch to another intoxicating substance instead,0.018678220503292122,1.87,18.6782205032922,19,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-25
@@ -330,105 +330,105 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q2_33,5,Strongly disagree,0.05132977119743627,5.13,51.32977119743648,48,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-33
 2026-044_q2_4,1,Good thing for the U.S.,0.7338139165309485,73.38,733.8139165309515,747,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-4
 2026-044_q2_4,2,Bad thing for the U.S.,0.2661860834690517,26.62,266.1860834690528,253,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-4
-2026-044_q2_5_1,0,"",0.16307481865527407,16.31,163.07481865527473,183,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,1,"",0.0924828966359084,9.25,92.48289663590879,105,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,2,"",0.033004413569448936,3.3,33.00441356944907,39,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,3,"",0.01828764344699339,1.83,18.287643446993464,21,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,4,"",0.024024438492841894,2.4,24.02443849284199,28,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,5,"",0.02656591633273119,2.66,26.565916332731298,24,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,6,"",0.012599414651879505,1.26,12.599414651879556,13,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,7,"",0.010100071631323393,1.01,10.100071631323434,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,8,"",0.006451510188010362,0.65,6.4515101880103884,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,9,"",0.012144144745233999,1.21,12.144144745234048,14,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,10,"",0.012317426739513757,1.23,12.317426739513808,13,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,11,"",0.005552580102894125,0.56,5.552580102894148,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,12,"",0.004106232893680247,0.41,4.1062328936802635,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,13,"",0.0027185200439783916,0.27,2.7185200439784025,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,14,"",0.004493425339884362,0.45,4.49342533988438,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,15,"",0.007624934334451029,0.76,7.62493433445106,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,16,"",0.005821312401207424,0.58,5.821312401207448,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,17,"",0.002730722527109126,0.27,2.7307225271091373,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,18,"",0.0016899145281082581,0.17,1.689914528108265,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,19,"",0.004389521196995932,0.44,4.3895211969959504,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,20,"",0.005959602910363868,0.6,5.959602910363892,7,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,21,"",0.006197633850435127,0.62,6.197633850435152,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,22,"",0.0033196007616143365,0.33,3.31960076161435,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,23,"",0.0041942055099219045,0.42,4.194205509921922,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,24,"",0.0034539059520919077,0.35,3.453905952091922,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,25,"",0.002767612282411471,0.28,2.7676122824114824,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,26,"",0.0033676612571826906,0.34,3.3676612571827045,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,28,"",0.004922895322500653,0.49,4.922895322500673,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,29,"",0.0028469817642871203,0.28,2.846981764287132,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,30,"",0.00959206349124173,0.96,9.592063491241769,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,31,"",0.003458508701328198,0.35,3.458508701328212,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,32,"",0.006950940809720405,0.7,6.950940809720434,7,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,34,"",0.002620135863117706,0.26,2.6201358631177167,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,35,"",0.0010653957643875084,0.11,1.0653957643875127,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,36,"",0.0020924198207365914,0.21,2.0924198207366,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,37,"",0.0007276770273914185,0.07,0.7276770273914215,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,38,"",0.0006430493552984596,0.06,0.6430493552984623,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,39,"",0.004933202276097258,0.49,4.933202276097278,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,40,"",0.011052855313638105,1.11,11.052855313638151,12,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,41,"",0.0027109049296220687,0.27,2.71090492962208,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,42,"",0.0018588580314686126,0.19,1.8588580314686203,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,43,"",0.0030105224246505845,0.3,3.010522424650597,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,44,"",0.0034147602692421457,0.34,3.4147602692421595,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,45,"",0.00943747707265166,0.94,9.4374770726517,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,46,"",0.0007636769118084491,0.08,0.7636769118084522,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,47,"",0.0042793104484693196,0.43,4.279310448469337,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,48,"",0.005681790448347187,0.57,5.68179044834721,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,49,"",0.007690376963437186,0.77,7.690376963437217,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,50,"",0.026865261007904866,2.69,26.865261007904977,20,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,51,"",0.00915120990237472,0.92,9.151209902374758,10,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,52,"",0.00742462606245282,0.74,7.42462606245285,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,53,"",0.0026452894107984056,0.26,2.6452894107984166,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,54,"",0.001652650178320623,0.17,1.6526501783206298,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,55,"",0.001471290881437659,0.15,1.471290881437665,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,56,"",0.006807743510832463,0.68,6.80774351083249,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,57,"",0.0007644425572974882,0.08,0.7644425572974913,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,58,"",0.0018693730855311437,0.19,1.8693730855311514,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,59,"",0.005347304626770621,0.53,5.347304626770643,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,60,"",0.006647966829727739,0.66,6.647966829727766,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,61,"",0.01553080833110817,1.55,15.530808331108235,11,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,62,"",0.004566304000325471,0.46,4.5663040003254896,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,63,"",0.007762702776154244,0.78,7.762702776154276,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,64,"",0.0046547708358879135,0.47,4.654770835887932,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,65,"",0.006355277045633644,0.64,6.35527704563367,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,66,"",0.0020326014662395515,0.2,2.03260146623956,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,67,"",0.0027578856361488826,0.28,2.757885636148894,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,68,"",0.0009346743571572668,0.09,0.9346743571572707,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,69,"",0.006176142039509516,0.62,6.176142039509542,7,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,70,"",0.008554566903768525,0.86,8.55456690376856,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,71,"",0.008182954227382432,0.82,8.182954227382465,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,72,"",0.008193347032107135,0.82,8.193347032107168,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,73,"",0.0042897898993365345,0.43,4.289789899336552,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,74,"",0.0026110902955433124,0.26,2.611090295543323,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,75,"",0.009829225845592258,0.98,9.829225845592298,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,76,"",0.0036212645877999553,0.36,3.62126458779997,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,77,"",0.0008096967182226854,0.08,0.8096967182226886,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,78,"",0.00411176297435519,0.41,4.111762974355207,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,79,"",0.005371461363215195,0.54,5.371461363215217,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,80,"",0.013486693056614416,1.35,13.48669305661447,16,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,81,"",0.012688568227095397,1.27,12.688568227095448,12,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,82,"",0.0094591467247032,0.95,9.459146724703238,11,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,83,"",0.004357198025067674,0.44,4.357198025067692,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,84,"",0.0066491544749162895,0.66,6.649154474916316,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,85,"",0.010235923850469623,1.02,10.235923850469664,10,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,86,"",0.004657903206206785,0.47,4.657903206206804,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,87,"",0.006162752811358601,0.62,6.162752811358626,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,88,"",0.00513857997586048,0.51,5.138579975860501,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,89,"",0.003577204251739781,0.36,3.5772042517397957,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,90,"",0.027669323710429596,2.77,27.66932371042971,23,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,91,"",0.016847854560254186,1.68,16.847854560254255,13,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,92,"",0.004345743447672515,0.43,4.345743447672533,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,93,"",0.006055187269130471,0.61,6.055187269130496,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,94,"",0.0029642276704104774,0.3,2.9642276704104895,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,95,"",0.01333806278596549,1.33,13.338062785965544,11,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,96,"",0.012141201651330603,1.21,12.141201651330652,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,97,"",0.008408257701749362,0.84,8.408257701749397,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,98,"",0.007237906563138809,0.72,7.237906563138838,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,99,"",0.008559708647501111,0.86,8.559708647501147,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
-2026-044_q2_5_1,100,"",0.06983203300851734,6.98,69.83203300851763,63,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5_1
+2026-044_q2_5_1,0,,0.16307481865527407,16.31,163.07481865527473,183,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,1,,0.0924828966359084,9.25,92.48289663590879,105,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,2,,0.033004413569448936,3.3,33.00441356944907,39,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,3,,0.01828764344699339,1.83,18.287643446993464,21,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,4,,0.024024438492841894,2.4,24.02443849284199,28,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,5,,0.02656591633273119,2.66,26.565916332731298,24,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,6,,0.012599414651879505,1.26,12.599414651879556,13,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,7,,0.010100071631323393,1.01,10.100071631323434,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,8,,0.006451510188010362,0.65,6.4515101880103884,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,9,,0.012144144745233999,1.21,12.144144745234048,14,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,10,,0.012317426739513757,1.23,12.317426739513808,13,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,11,,0.005552580102894125,0.56,5.552580102894148,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,12,,0.004106232893680247,0.41,4.1062328936802635,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,13,,0.0027185200439783916,0.27,2.7185200439784025,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,14,,0.004493425339884362,0.45,4.49342533988438,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,15,,0.007624934334451029,0.76,7.62493433445106,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,16,,0.005821312401207424,0.58,5.821312401207448,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,17,,0.002730722527109126,0.27,2.7307225271091373,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,18,,0.0016899145281082581,0.17,1.689914528108265,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,19,,0.004389521196995932,0.44,4.3895211969959504,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,20,,0.005959602910363868,0.6,5.959602910363892,7,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,21,,0.006197633850435127,0.62,6.197633850435152,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,22,,0.0033196007616143365,0.33,3.31960076161435,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,23,,0.0041942055099219045,0.42,4.194205509921922,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,24,,0.0034539059520919077,0.35,3.453905952091922,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,25,,0.002767612282411471,0.28,2.7676122824114824,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,26,,0.0033676612571826906,0.34,3.3676612571827045,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,28,,0.004922895322500653,0.49,4.922895322500673,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,29,,0.0028469817642871203,0.28,2.846981764287132,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,30,,0.00959206349124173,0.96,9.592063491241769,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,31,,0.003458508701328198,0.35,3.458508701328212,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,32,,0.006950940809720405,0.7,6.950940809720434,7,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,34,,0.002620135863117706,0.26,2.6201358631177167,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,35,,0.0010653957643875084,0.11,1.0653957643875127,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,36,,0.0020924198207365914,0.21,2.0924198207366,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,37,,0.0007276770273914185,0.07,0.7276770273914215,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,38,,0.0006430493552984596,0.06,0.6430493552984623,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,39,,0.004933202276097258,0.49,4.933202276097278,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,40,,0.011052855313638105,1.11,11.052855313638151,12,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,41,,0.0027109049296220687,0.27,2.71090492962208,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,42,,0.0018588580314686126,0.19,1.8588580314686203,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,43,,0.0030105224246505845,0.3,3.010522424650597,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,44,,0.0034147602692421457,0.34,3.4147602692421595,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,45,,0.00943747707265166,0.94,9.4374770726517,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,46,,0.0007636769118084491,0.08,0.7636769118084522,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,47,,0.0042793104484693196,0.43,4.279310448469337,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,48,,0.005681790448347187,0.57,5.68179044834721,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,49,,0.007690376963437186,0.77,7.690376963437217,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,50,,0.026865261007904866,2.69,26.865261007904977,20,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,51,,0.00915120990237472,0.92,9.151209902374758,10,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,52,,0.00742462606245282,0.74,7.42462606245285,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,53,,0.0026452894107984056,0.26,2.6452894107984166,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,54,,0.001652650178320623,0.17,1.6526501783206298,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,55,,0.001471290881437659,0.15,1.471290881437665,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,56,,0.006807743510832463,0.68,6.80774351083249,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,57,,0.0007644425572974882,0.08,0.7644425572974913,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,58,,0.0018693730855311437,0.19,1.8693730855311514,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,59,,0.005347304626770621,0.53,5.347304626770643,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,60,,0.006647966829727739,0.66,6.647966829727766,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,61,,0.01553080833110817,1.55,15.530808331108235,11,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,62,,0.004566304000325471,0.46,4.5663040003254896,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,63,,0.007762702776154244,0.78,7.762702776154276,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,64,,0.0046547708358879135,0.47,4.654770835887932,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,65,,0.006355277045633644,0.64,6.35527704563367,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,66,,0.0020326014662395515,0.2,2.03260146623956,2,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,67,,0.0027578856361488826,0.28,2.757885636148894,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,68,,0.0009346743571572668,0.09,0.9346743571572707,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,69,,0.006176142039509516,0.62,6.176142039509542,7,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,70,,0.008554566903768525,0.86,8.55456690376856,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,71,,0.008182954227382432,0.82,8.182954227382465,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,72,,0.008193347032107135,0.82,8.193347032107168,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,73,,0.0042897898993365345,0.43,4.289789899336552,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,74,,0.0026110902955433124,0.26,2.611090295543323,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,75,,0.009829225845592258,0.98,9.829225845592298,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,76,,0.0036212645877999553,0.36,3.62126458779997,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,77,,0.0008096967182226854,0.08,0.8096967182226886,1,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,78,,0.00411176297435519,0.41,4.111762974355207,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,79,,0.005371461363215195,0.54,5.371461363215217,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,80,,0.013486693056614416,1.35,13.48669305661447,16,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,81,,0.012688568227095397,1.27,12.688568227095448,12,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,82,,0.0094591467247032,0.95,9.459146724703238,11,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,83,,0.004357198025067674,0.44,4.357198025067692,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,84,,0.0066491544749162895,0.66,6.649154474916316,6,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,85,,0.010235923850469623,1.02,10.235923850469664,10,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,86,,0.004657903206206785,0.47,4.657903206206804,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,87,,0.006162752811358601,0.62,6.162752811358626,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,88,,0.00513857997586048,0.51,5.138579975860501,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,89,,0.003577204251739781,0.36,3.5772042517397957,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,90,,0.027669323710429596,2.77,27.66932371042971,23,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,91,,0.016847854560254186,1.68,16.847854560254255,13,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,92,,0.004345743447672515,0.43,4.345743447672533,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,93,,0.006055187269130471,0.61,6.055187269130496,5,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,94,,0.0029642276704104774,0.3,2.9642276704104895,3,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,95,,0.01333806278596549,1.33,13.338062785965544,11,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,96,,0.012141201651330603,1.21,12.141201651330652,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,97,,0.008408257701749362,0.84,8.408257701749397,9,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,98,,0.007237906563138809,0.72,7.237906563138838,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,99,,0.008559708647501111,0.86,8.559708647501147,8,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
+2026-044_q2_5_1,100,,0.06983203300851734,6.98,69.83203300851763,63,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-5
 2026-044_q2_6,1,Very optimistic,0.12714996794821787,12.71,127.14996794821838,116,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-6
 2026-044_q2_6,2,Somewhat optimistic,0.21023796272788842,21.02,210.23796272788928,188,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-6
 2026-044_q2_6,3,Neither optimistic or pessimistic,0.20400120028109223,20.4,204.00120028109305,181,false,https://reports.verasight.io/reports/omnibus-2026-044#q-2-6
@@ -480,10 +480,10 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q3_16,3,Somewhat important,0.2592469168916748,25.92,259.24691689167804,244,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-16
 2026-044_q3_16,4,Not too important,0.13680702140294984,13.68,136.80702140295156,137,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-16
 2026-044_q3_16,5,Not at all important,0.11533670516099763,11.53,115.33670516099909,109,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-16
-2026-044_q3_17,1,Very worried,0.2924910309602855,29.25,292.4910309602892,321,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-17
-2026-044_q3_17,2,Somewhat worried,0.3451555416096518,34.52,345.15554160965615,336,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-17
-2026-044_q3_17,3,Not very worried,0.19605811784129418,19.61,196.05811784129665,182,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-17
-2026-044_q3_17,4,Not at all worried,0.16629530958876848,16.63,166.29530958877058,161,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-17
+2026-044_q3_17,1,Very worried,0.2924910309602855,29.25,292.4910309602892,321,false,https://reports.verasight.io/reports/asa-2025#how-worried-are-you-about-climate-change
+2026-044_q3_17,2,Somewhat worried,0.3451555416096518,34.52,345.15554160965615,336,false,https://reports.verasight.io/reports/asa-2025#how-worried-are-you-about-climate-change
+2026-044_q3_17,3,Not very worried,0.19605811784129418,19.61,196.05811784129665,182,false,https://reports.verasight.io/reports/asa-2025#how-worried-are-you-about-climate-change
+2026-044_q3_17,4,Not at all worried,0.16629530958876848,16.63,166.29530958877058,161,false,https://reports.verasight.io/reports/asa-2025#how-worried-are-you-about-climate-change
 2026-044_q3_18,1,A great deal,0.17837597987734988,17.84,178.37597987735214,186,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-18
 2026-044_q3_18,2,A moderate amount,0.3312253974190991,33.12,331.2253974191033,337,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-18
 2026-044_q3_18,3,Only a little,0.2146059681428638,21.46,214.60596814286652,208,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-18
@@ -544,7 +544,7 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q3_29,2,Somewhat oppose,0.09806253071888543,9.81,98.06253071888666,101,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-29
 2026-044_q3_29,3,Neither oppose nor support,0.25094432027198404,25.09,250.9443202719872,232,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-29
 2026-044_q3_29,4,Somewhat support,0.24810683873768677,24.81,248.1068387376899,262,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-29
-2026-044_q3_29,5,Strongly support,0.2599597420729285,26.0,259.95974207293176,265,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-29
+2026-044_q3_29,5,Strongly support,0.2599597420729285,26,259.95974207293176,265,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-29
 2026-044_q3_3,1,Very confident,0.2141280219071956,21.41,214.1280219071983,208,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-3
 2026-044_q3_3,2,Somewhat confident,0.4626861122396375,46.27,462.68611223964336,462,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-3
 2026-044_q3_3,3,Not very confident,0.23171571688819076,23.17,231.7157168881937,239,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-3
@@ -569,42 +569,42 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q3_33,3,Somewhat prefer allowing citizens to attest to their citizenship without documentary proof,0.12689195618507,12.69,126.89195618507158,129,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-33
 2026-044_q3_33,4,Strongly prefer allowing citizens to attest to their citizenship without documentary proof,0.15820263609323576,15.82,158.20263609323774,174,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-33
 2026-044_q3_33,5,Not sure,0.07929514497297963,7.93,79.29514497298062,82,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-33
-2026-044_q3_4_1,1,1,0.21866994668769543,21.87,218.6699466876982,211,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_1
-2026-044_q3_4_1,2,2,0.20859348432360816,20.86,208.5934843236108,208,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_1
-2026-044_q3_4_1,3,3,0.17974990782888853,17.97,179.7499078288908,175,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_1
-2026-044_q3_4_1,4,4,0.1476555736701533,14.77,147.65557367015518,158,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_1
-2026-044_q3_4_1,5,5,0.12790071901223965,12.79,127.90071901224125,129,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_1
-2026-044_q3_4_1,6,6,0.11743036847741485,11.74,117.43036847741634,119,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_1
-2026-044_q3_4_2,1,1,0.28292745125518215,28.29,282.9274512551857,291,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_2
-2026-044_q3_4_2,2,2,0.2290960405659214,22.91,229.09604056592428,226,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_2
-2026-044_q3_4_2,3,3,0.19044538903950223,19.04,190.44538903950462,192,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_2
-2026-044_q3_4_2,4,4,0.13204895436091452,13.2,132.04895436091618,124,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_2
-2026-044_q3_4_2,5,5,0.10058493206967228,10.06,100.58493206967356,99,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_2
-2026-044_q3_4_2,6,6,0.06489723270880741,6.49,64.89723270880823,68,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_2
-2026-044_q3_4_3,1,1,0.21536218494031165,21.54,215.36218494031436,216,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_3
-2026-044_q3_4_3,2,2,0.1725188776420184,17.25,172.51887764202058,177,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_3
-2026-044_q3_4_3,3,3,0.11684295071240046,11.68,116.84295071240193,120,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_3
-2026-044_q3_4_3,4,4,0.13098541419983092,13.1,130.98541419983258,110,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_3
-2026-044_q3_4_3,5,5,0.12311327732313618,12.31,123.11327732313774,121,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_3
-2026-044_q3_4_3,6,6,0.24117729518230235,24.12,241.1772951823054,256,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_3
-2026-044_q3_4_4,1,1,0.11857665378917226,11.86,118.57665378917376,113,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_4
-2026-044_q3_4_4,2,2,0.13506230788030224,13.51,135.06230788030393,138,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_4
-2026-044_q3_4_4,3,3,0.17793416179117486,17.79,177.9341617911771,186,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_4
-2026-044_q3_4_4,4,4,0.17993488587982892,17.99,179.9348858798312,188,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_4
-2026-044_q3_4_4,5,5,0.20964226072879336,20.96,209.642260728796,202,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_4
-2026-044_q3_4_4,6,6,0.17884972993072829,17.88,178.84972993073055,173,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_4
-2026-044_q3_4_5,1,1,0.08597260820732093,8.6,85.97260820732201,79,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_5
-2026-044_q3_4_5,2,2,0.11865029696603435,11.87,118.65029696603585,122,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_5
-2026-044_q3_4_5,3,3,0.1655112497932924,16.55,165.5112497932945,163,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_5
-2026-044_q3_4_5,4,4,0.21010584324725617,21.01,210.10584324725883,213,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_5
-2026-044_q3_4_5,5,5,0.2345915204984318,23.46,234.59152049843476,238,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_5
-2026-044_q3_4_5,6,6,0.18516848128766428,18.52,185.16848128766662,185,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_5
-2026-044_q3_4_6,1,1,0.07849115512031755,7.85,78.49115512031854,90,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_6
-2026-044_q3_4_6,2,2,0.1360789926221154,13.61,136.0789926221171,129,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_6
-2026-044_q3_4_6,3,3,0.16951634083474149,16.95,169.51634083474363,164,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_6
-2026-044_q3_4_6,4,4,0.19926932864201607,19.93,199.2693286420186,207,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_6
-2026-044_q3_4_6,5,5,0.20416729036772668,20.42,204.16729036772927,211,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_6
-2026-044_q3_4_6,6,6,0.21247689241308276,21.25,212.47689241308544,199,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4_6
+2026-044_q3_4_1,1,1,0.21866994668769543,21.87,218.6699466876982,211,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_1,2,2,0.20859348432360816,20.86,208.5934843236108,208,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_1,3,3,0.17974990782888853,17.97,179.7499078288908,175,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_1,4,4,0.1476555736701533,14.77,147.65557367015518,158,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_1,5,5,0.12790071901223965,12.79,127.90071901224125,129,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_1,6,6,0.11743036847741485,11.74,117.43036847741634,119,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_2,1,1,0.28292745125518215,28.29,282.9274512551857,291,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_2,2,2,0.2290960405659214,22.91,229.09604056592428,226,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_2,3,3,0.19044538903950223,19.04,190.44538903950462,192,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_2,4,4,0.13204895436091452,13.2,132.04895436091618,124,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_2,5,5,0.10058493206967228,10.06,100.58493206967356,99,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_2,6,6,0.06489723270880741,6.49,64.89723270880823,68,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_3,1,1,0.21536218494031165,21.54,215.36218494031436,216,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_3,2,2,0.1725188776420184,17.25,172.51887764202058,177,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_3,3,3,0.11684295071240046,11.68,116.84295071240193,120,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_3,4,4,0.13098541419983092,13.1,130.98541419983258,110,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_3,5,5,0.12311327732313618,12.31,123.11327732313774,121,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_3,6,6,0.24117729518230235,24.12,241.1772951823054,256,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_4,1,1,0.11857665378917226,11.86,118.57665378917376,113,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_4,2,2,0.13506230788030224,13.51,135.06230788030393,138,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_4,3,3,0.17793416179117486,17.79,177.9341617911771,186,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_4,4,4,0.17993488587982892,17.99,179.9348858798312,188,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_4,5,5,0.20964226072879336,20.96,209.642260728796,202,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_4,6,6,0.17884972993072829,17.88,178.84972993073055,173,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_5,1,1,0.08597260820732093,8.6,85.97260820732201,79,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_5,2,2,0.11865029696603435,11.87,118.65029696603585,122,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_5,3,3,0.1655112497932924,16.55,165.5112497932945,163,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_5,4,4,0.21010584324725617,21.01,210.10584324725883,213,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_5,5,5,0.2345915204984318,23.46,234.59152049843476,238,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_5,6,6,0.18516848128766428,18.52,185.16848128766662,185,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_6,1,1,0.07849115512031755,7.85,78.49115512031854,90,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_6,2,2,0.1360789926221154,13.61,136.0789926221171,129,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_6,3,3,0.16951634083474149,16.95,169.51634083474363,164,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_6,4,4,0.19926932864201607,19.93,199.2693286420186,207,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_6,5,5,0.20416729036772668,20.42,204.16729036772927,211,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
+2026-044_q3_4_6,6,6,0.21247689241308276,21.25,212.47689241308544,199,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-4
 2026-044_q3_5,1,State legislature,0.4253161972452633,42.53,425.3161972452687,468,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-5
 2026-044_q3_5,2,U.S. House/U.S. Senate,0.17129603785779488,17.13,171.29603785779705,151,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-5
 2026-044_q3_5,3,Governor,0.15537167036822722,15.54,155.3716703682292,142,false,https://reports.verasight.io/reports/omnibus-2026-044#q-3-5
@@ -758,8 +758,8 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q4_30,3,3-4 weeks,0.10318801408428308,10.32,103.18801408428374,92,false,https://reports.verasight.io/reports/omnibus-2026-044#q-4-30
 2026-044_q4_30,4,1-2 months,0.028757524457604922,2.88,28.757524457605104,33,false,https://reports.verasight.io/reports/omnibus-2026-044#q-4-30
 2026-044_q4_30,5,Indefinitely; as long as it takes,0.1653712925244197,16.54,165.37129252442077,173,false,https://reports.verasight.io/reports/omnibus-2026-044#q-4-30
-2026-044_q4_31,1,"No, I feel less free to speak my mind than I used to",0.4577658146460169,45.78,457.7658146460198,477,false,https://reports.verasight.io/reports/omnibus-2026-044#q-4-31
-2026-044_q4_31,2,"Yes, I feel as free to speak my mind as I used to",0.542234185353983,54.22,542.2341853539865,523,false,https://reports.verasight.io/reports/omnibus-2026-044#q-4-31
+2026-044_q4_31,1,"No, I feel less free to speak my mind than I used to",0.4577658146460169,45.78,457.7658146460198,477,false,https://verasight-apsa-2023.tiiny.co
+2026-044_q4_31,2,"Yes, I feel as free to speak my mind as I used to",0.542234185353983,54.22,542.2341853539865,523,false,https://verasight-apsa-2023.tiiny.co
 2026-044_q4_32,1,This sort of talk is evitable and has always been present in American politics,0.19400463753624195,19.4,194.0046375362432,184,false,https://reports.verasight.io/reports/omnibus-2026-044#q-4-32
 2026-044_q4_32,2,This sort of talk is a sign of the breakdown of American democracy,0.36247342421931106,36.25,362.47342421931336,392,false,https://reports.verasight.io/reports/omnibus-2026-044#q-4-32
 2026-044_q4_32,3,This sort of talk should be banned by the government,0.16670476883998436,16.67,166.70476883998543,173,false,https://reports.verasight.io/reports/omnibus-2026-044#q-4-32
@@ -854,14 +854,14 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q5_18,4,No confidence at all,0.15980912257775082,15.98,159.80912257774744,140,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-18
 2026-044_q5_19,1,A great deal of confidence,0.06633370034187124,6.63,66.33370034186983,59,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-19
 2026-044_q5_19,2,A fair amount of confidence,0.32855702336944853,32.86,328.5570233694416,344,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-19
-2026-044_q5_19,3,Not too much confidence,0.36996743853267283,37.0,369.967438532665,378,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-19
+2026-044_q5_19,3,Not too much confidence,0.36996743853267283,37,369.967438532665,378,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-19
 2026-044_q5_19,4,No confidence at all,0.23514183775600742,23.51,235.14183775600245,219,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-19
 2026-044_q5_2,1,Strongly agree,0.22325510602692333,22.33,223.2551060269186,212,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-2
 2026-044_q5_2,2,Agree,0.33959678476524846,33.96,339.5967847652413,339,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-2
 2026-044_q5_2,3,Neither agree nor disagree,0.29630152585665576,29.63,296.3015258566495,298,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-2
 2026-044_q5_2,4,Disagree,0.11808192782869685,11.81,118.08192782869435,127,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-2
 2026-044_q5_2,5,Strongly disagree,0.02276465552247557,2.28,22.76465552247509,24,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-2
-2026-044_q5_20,1,Yes,0.2200257758609507,22.0,220.02577586094606,221,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-20
+2026-044_q5_20,1,Yes,0.2200257758609507,22,220.02577586094606,221,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-20
 2026-044_q5_20,2,No,0.7651473176386422,76.51,765.147317638626,768,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-20
 2026-044_q5_20,3,Prefer not to answer,0.014826906500407168,1.48,14.826906500406855,11,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-20
 2026-044_q5_21,1,Yes,0.31851049047623753,31.85,318.5104904762308,325,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-21
@@ -869,7 +869,7 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q5_21,3,Prefer not to answer,0.015931058748530316,1.59,15.93105874852998,14,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-21
 2026-044_q5_22,1,Paperless Post,0.047500606164170144,4.75,47.50060616416914,49,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-22
 2026-044_q5_22,2,Evite,0.10567676401657314,10.57,105.6767640165709,116,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-22
-2026-044_q5_22,3,Partiful,0.02998030147899455,3.0,29.980301478993916,26,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-22
+2026-044_q5_22,3,Partiful,0.02998030147899455,3,29.980301478993916,26,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-22
 2026-044_q5_22,4,Greenvelope,0.005272325005627421,0.53,5.27232500562731,4,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-22
 2026-044_q5_22,5,Eventbrite,0.037648011270255875,3.76,37.64801127025508,40,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-22
 2026-044_q5_22,6,Canva,0.15229492420145388,15.23,152.29492420145067,132,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-22
@@ -889,13 +889,13 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q5_24,3,Somewhat concerned,0.257061500478123,25.71,257.0615004781175,264,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-24
 2026-044_q5_24,4,Fairly concerned,0.14771580182154043,14.77,147.7158018215373,152,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-24
 2026-044_q5_24,5,Extremely concerned,0.10117492243313425,10.12,101.17492243313211,101,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-24
-2026-044_q5_25,1,Aggressive driving,0.19636508655102974,19.64,196.3650865510256,202,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-25
-2026-044_q5_25,2,Distracted driving,0.45747335189678784,45.75,457.4733518967782,478,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-25
-2026-044_q5_25,3,Driving under the influence of alcohol,0.1844888160579183,18.45,184.48881605791442,169,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-25
-2026-044_q5_25,4,Driving under the influence of cannabis,0.01692999858404637,1.69,16.92999858404601,16,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-25
-2026-044_q5_25,5,Driving under the influence of substances other than alcohol or cannabis,0.04530211594354668,4.53,45.30211594354572,42,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-25
-2026-044_q5_25,6,Lack of occupant protection (such as not wearing a seatbelt or not wearing a helmet),0.013485819259131828,1.35,13.485819259131544,13,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-25
-2026-044_q5_25,7,Speeding,0.08595481170753921,8.6,85.9548117075374,80,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-25
+2026-044_q5_25,1,Aggressive driving,0.19636508655102974,19.64,196.3650865510256,202,false,https://verasight-apha-2024.tiiny.co
+2026-044_q5_25,2,Distracted driving,0.45747335189678784,45.75,457.4733518967782,478,false,https://verasight-apha-2024.tiiny.co
+2026-044_q5_25,3,Driving under the influence of alcohol,0.1844888160579183,18.45,184.48881605791442,169,false,https://verasight-apha-2024.tiiny.co
+2026-044_q5_25,4,Driving under the influence of cannabis,0.01692999858404637,1.69,16.92999858404601,16,false,https://verasight-apha-2024.tiiny.co
+2026-044_q5_25,5,Driving under the influence of substances other than alcohol or cannabis,0.04530211594354668,4.53,45.30211594354572,42,false,https://verasight-apha-2024.tiiny.co
+2026-044_q5_25,6,Lack of occupant protection (such as not wearing a seatbelt or not wearing a helmet),0.013485819259131828,1.35,13.485819259131544,13,false,https://verasight-apha-2024.tiiny.co
+2026-044_q5_25,7,Speeding,0.08595481170753921,8.6,85.9548117075374,80,false,https://verasight-apha-2024.tiiny.co
 2026-044_q5_26,1,Strongly support,0.2643368563126545,26.43,264.33685631264893,274,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-26
 2026-044_q5_26,2,Support,0.16237096676680413,16.24,162.3709667668007,160,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-26
 2026-044_q5_26,3,Neither support nor oppose,0.21145424468738983,21.15,211.45424468738534,203,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-26
@@ -938,7 +938,7 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q5_30,8,4-5 times per day,0.03227044359363151,3.23,32.27044359363082,33,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-30
 2026-044_q5_30,9,6 or more times per day,0.0344052798192984,3.44,34.40527981929767,34,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-30
 2026-044_q5_30,10,Don't know,0.0270621878341006,2.71,27.062187834100026,24,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-30
-2026-044_q5_31,1,No,0.3900004062299612,39.0,390.00040622995294,370,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-31
+2026-044_q5_31,1,No,0.3900004062299612,39,390.00040622995294,370,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-31
 2026-044_q5_31,2,"Yes, I try to avoid eating ultra-processed foods",0.4722707841549736,47.23,472.2707841549636,502,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-31
 2026-044_q5_31,3,"Yes, I never eat any ultra-processed foods",0.042261790144084606,4.23,42.26179014408371,40,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-31
 2026-044_q5_31,4,"Yes, I try to eat ultra-processed foods",0.0194293467415451,1.94,19.429346741544688,16,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-31
@@ -952,7 +952,7 @@ question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,un
 2026-044_q5_33,1,They genuinely didn't notice or were completely preoccupied,0.0756426898016575,7.56,75.6426898016559,72,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-33
 2026-044_q5_33,2,They probably noticed but were dealing with something genuinely pressing,0.07769723325324795,7.77,77.69723325324631,72,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-33
 2026-044_q5_33,3,Hard to say- people do things for all kinds of reasons,0.36881371622236914,36.88,368.81371622236134,371,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-33
-2026-044_q5_33,4,They probably noticed but helping strangers just isn't something they think to do,0.1600267542250712,16.0,160.02675422506783,164,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-33
+2026-044_q5_33,4,They probably noticed but helping strangers just isn't something they think to do,0.1600267542250712,16,160.02675422506783,164,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-33
 2026-044_q5_33,5,They probably noticed and simply didn't feel it was their concern,0.31781960649765423,31.78,317.8196064976475,321,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-33
 2026-044_q5_4,1,Strongly disagree,0.025204055204311297,2.52,25.204055204310762,23,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-4
 2026-044_q5_4,2,Disagree,0.03762870299698378,3.76,37.62870299698299,36,false,https://reports.verasight.io/reports/omnibus-2026-044#q-5-4
